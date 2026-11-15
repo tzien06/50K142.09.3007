@@ -1,0 +1,9 @@
+{% load static %}<!doctype html>
+<html lang="vi">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{% block title %}NT Dried Seafood{% endblock %}</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{% static 'css/theme.css' %}"><link rel="stylesheet" href="{% static 'css/components.css' %}"><link rel="stylesheet" href="{% static 'css/auth.css' %}">
+<script src="{% static 'js/money-input.js' %}?v=20261114-3" defer></script><script src="{% static 'js/date-input.js' %}" defer></script><script src="{% static 'js/http.js' %}" defer></script><script src="{% static 'js/order-drafts.js' %}" defer></script>{% block extra_head %}{% endblock %}<script src="{% static 'js/app.js' %}" defer></script><script src="{% static 'js/form-drafts.js' %}" defer></script></head>
+<body><div class="app-shell">{% block content %}{% endblock %}</div></body>
+</html>

@@ -1,0 +1,2 @@
+{% extends 'catalog/base.html' %}
+{% block content %}<div class="catalog-page">{% include 'partials/appbar.html' with title='Chi tiết sản phẩm' %}<main class="catalog-content"><section class="card card-yellow product-information"><h2>Thông tin sản phẩm</h2><dl>{% for row in rows %}<div><dt>{{ row.label }}</dt><dd>{% if row.status %}{% include 'partials/badge.html' with label=row.value variant='active' %}{% else %}{{ row.value }}{% endif %}</dd></div>{% endfor %}</dl></section></main></div>{% endblock %}

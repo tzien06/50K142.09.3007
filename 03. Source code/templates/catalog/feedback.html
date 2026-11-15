@@ -1,0 +1,1 @@
+<div class="product-feedback{% if error %} product-feedback-error{% endif %}{% if above_actions %} above-actions{% endif %}" role="{% if error %}alert{% else %}status{% endif %}">{% if error %}{% include 'partials/icon.html' with icon='info' %}{% endif %}<strong>{{ text }}</strong></div>

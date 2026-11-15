@@ -1,0 +1,16 @@
+{% extends 'catalog/base.html' %}
+{% block content %}<div class="catalog-page catalog-form-page">{% include 'partials/appbar.html' %}
+<main class="catalog-content"><form method="post" novalidate id="product-form" data-product-form {% if editing %}data-editing="true"{% endif %} data-draft-key="{{ draft_key }}" data-draft-user="{{ request.user.pk }}" data-bound="{{ form.is_bound|yesno:'true,false' }}">{% csrf_token %}{% if not editing %}<input type="hidden" name="code_token" value="{{ code_token }}">{% endif %}
+<div class="product-grid"><div class="product-field field-full"><label for="id_code">Mã sản phẩm</label><input id="id_code" name="code" value="{{ code }}" readonly></div>
+{% include 'catalog/field.html' with field=form.name full=True %}
+{% include 'catalog/field.html' with field=form.unit %}
+{% if not editing %}{% include 'catalog/field.html' with field=form.wholesale_threshold %}{% endif %}
+{% include 'catalog/field.html' with field=form.cost_price currency=True %}
+{% include 'catalog/field.html' with field=form.retail_price currency=True %}
+{% include 'catalog/field.html' with field=form.wholesale_price currency=True %}
+{% include 'catalog/field.html' with field=form.loyal_retail_price currency=True %}
+{% include 'catalog/field.html' with field=form.loyal_wholesale_price currency=True %}
+</div>{{ form.initial|json_script:'product-original' }}{% if form.non_field_errors %}<div class="notice notice-error" role="alert">{{ form.non_field_errors }}</div>{% endif %}
+{% if save_error %}{% include 'catalog/feedback.html' with error=True text='Có lỗi xảy ra!' above_actions=True %}{% endif %}
+<div class="catalog-network-feedback" hidden>{% include 'catalog/feedback.html' with error=True text='Có lỗi xảy ra!' above_actions=True %}</div>
+<footer class="bottom-actions product-bottom-actions"><a class="button button-outline" href="{% url 'product-list' %}" data-product-cancel>Hủy</a><button class="button" type="submit" {% if editing and unchanged %}disabled{% endif %}>Lưu</button></footer></form></main></div>{% endblock %}

@@ -1,0 +1,14 @@
+{% extends 'catalog/base.html' %}
+{% block content %}<div class="catalog-page catalog-list">
+{% include 'partials/appbar.html' with title='Quản lý sản phẩm' menu=True %}
+<main class="catalog-content">
+<form method="get" action="{% url 'product-list' %}"><section class="card card-yellow product-search"><label for="product-query">Tìm kiếm sản phẩm</label><input id="product-query" name="q" value="{{ query }}" placeholder="Nhập tên sản phẩm" {% if no_results %}class="invalid" aria-invalid="true" aria-describedby="no-results"{% endif %}>{% if no_results %}<p class="field-error" id="no-results">Không tìm thấy sản phẩm phù hợp!</p>{% endif %}</section><button class="button search-submit" type="submit">Tìm kiếm</button></form>
+<div class="product-list-heading"><h2>{% if searching %}Kết quả tìm kiếm{% else %}Danh sách sản phẩm{% endif %}</h2>{% if is_owner %}<a class="button compact-button" href="{% url 'product-add' %}">+ Thêm sản phẩm</a>{% endif %}</div>
+<div class="product-cards">{% for product in products %}<article class="card product-card"><h3>{% include 'partials/badge.html' with label=product.code %}<span>{{ product.name }}</span></h3><div class="product-actions"><a class="button" href="{% url 'product-detail' product.code %}">Xem chi tiết</a>{% if is_owner %}<a class="button button-secondary" href="{% url 'product-edit' product.code %}">Sửa</a><a class="button button-danger" href="{% url 'product-delete' product.code %}?{{ return_query }}">Xóa</a>{% endif %}</div></article>{% endfor %}</div>
+{% include 'partials/pagination.html' with search_query=query %}
+{% for message in messages %}{% include 'catalog/feedback.html' with text=message %}{% endfor %}
+{% if load_error or delete_error %}{% include 'catalog/feedback.html' with error=True text='Có lỗi xảy ra!' %}{% endif %}
+</main><div class="catalog-network-feedback" hidden>{% include 'catalog/feedback.html' with error=True text='Có lỗi xảy ra!' %}</div>
+{% if confirm_delete %}{% include 'catalog/delete_dialog.html' %}{% endif %}
+{% if blocked %}{% include 'catalog/blocked_dialog.html' %}{% endif %}
+</div>{% endblock %}

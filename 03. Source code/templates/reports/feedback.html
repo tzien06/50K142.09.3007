@@ -1,0 +1,1 @@
+<div class="report-feedback{% if error %} error{% endif %}{% if empty %} empty{% endif %}" role="{% if error %}alert{% else %}status{% endif %}">{% if error %}{% include 'partials/icon.html' with icon='info' %}{% else %}{% include 'partials/icon.html' with icon='check-circle' %}{% endif %}<strong>{{ text }}</strong></div>

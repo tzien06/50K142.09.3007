@@ -1,0 +1,9 @@
+{% extends 'customers/base.html' %}
+{% block content %}<div class="customer-page customer-list-page">{% include 'partials/appbar.html' with title='Quản lý khách hàng' menu=True %}<main class="customer-content">
+<form method="get" action="{% url 'customer-list' %}" class="card card-yellow customer-search"><h2>Tìm kiếm khách hàng</h2><input name="q" id="customer-query" value="{{ query }}" placeholder="{% if owner %}Nhập tên hoặc số điện thoại{% else %}Nhập tên khách hàng{% endif %}" {% if no_results %}class="invalid" aria-invalid="true" aria-describedby="customer-no-results"{% endif %}>{% if no_results %}<p id="customer-no-results" class="field-error">Không tìm thấy khách hàng phù hợp!</p>{% endif %}
+{% include 'customers/group_select.html' %}<button class="button" type="submit">Tìm kiếm</button></form>
+<div class="customer-list-heading"><h2>{% if searching %}Kết quả tìm kiếm{% else %}Danh sách khách hàng{% endif %}</h2><a class="button" href="{% url 'customer-add' %}">+ Thêm khách hàng</a></div>
+<div class="customer-cards">{% for customer in customers %}<article class="card customer-card"><div><h3>{{ customer.name }}</h3>{% include 'partials/badge.html' with label=customer.group__name %}</div>{% if owner %}<p>SĐT: {{ customer.phone }}</p>{% endif %}<a class="button" href="{% url 'customer-detail' customer.code %}">Xem chi tiết</a></article>{% endfor %}</div>
+{% include 'partials/pagination.html' with search_query=query %}
+{% for message in messages %}{% include 'customers/feedback.html' with text=message %}{% endfor %}{% if error %}{% include 'customers/feedback.html' with text=error error=True %}{% endif %}
+<div class="customer-network-feedback" hidden>{% include 'customers/feedback.html' with text='Có lỗi xảy ra!' error=True %}</div></main></div>{% endblock %}

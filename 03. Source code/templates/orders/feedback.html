@@ -1,0 +1,1 @@
+<div class="order-feedback{% if error %} error{% endif %}{% if blocked %} blocked{% endif %}" role="{% if error %}alert{% else %}status{% endif %}">{% if error and not blocked %}{% include 'partials/icon.html' with icon='info' %}{% endif %}<strong>{{ text }}</strong></div>

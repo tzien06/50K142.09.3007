@@ -1,0 +1,10 @@
+{% extends 'accounts/management_base.html' %}
+{% block content %}<div class="employee-page employee-form-page{% if save_error %} has-save-error{% endif %}">{% include 'partials/appbar.html' with title='Quản lý tài khoản và phân quyền' menu=True %}
+<main class="employee-content"><h1>Thêm tài khoản</h1><p class="employee-required">* Thông tin bắt buộc</p>
+<form method="post" novalidate class="employee-add-form" id="employee-add-form" data-draft-key="accounts" data-draft-user="{{ request.user.pk }}" data-bound="{{ form.is_bound|yesno:'true,false' }}">{% csrf_token %}<section class="card card-yellow employee-form-card">
+{% include 'accounts/employee_field.html' with field=form.phone icon='phone' phone=True %}
+{% include 'accounts/employee_field.html' with field=form.password icon='lock' password=True %}
+{% include 'accounts/employee_field.html' with field=form.full_name icon='user' %}
+<fieldset class="employee-roles"><legend>Vai trò *</legend>{% for value,label in form.fields.role.choices %}<label class="employee-role{% if form.role.errors %} invalid{% endif %}"><input type="radio" name="role" value="{{ value }}" {% if form.role.value == value %}checked{% endif %} data-draft-field required><strong>{{ label }}</strong></label>{% endfor %}{% for error in form.role.errors %}<p class="employee-field-error field-error">{% include 'partials/icon.html' with icon='info' %}{{ error }}</p>{% endfor %}</fieldset>
+</section><footer class="account-actions"><button class="button button-outline" type="submit" formaction="{% url 'employee-cancel' %}" formnovalidate data-employee-cancel>Hủy</button><button class="button" type="submit">Lưu</button></footer>
+{% if save_error %}{% include 'accounts/feedback.html' with text='Có lỗi xảy ra!' error=True %}{% endif %}<div class="employee-network-feedback" hidden>{% include 'accounts/feedback.html' with text='Có lỗi xảy ra!' error=True %}</div></form></main></div>{% endblock %}

@@ -1,0 +1,10 @@
+{% extends 'base.html' %}
+{% block title %}Trang chủ · NT Dried Seafood{% endblock %}
+{% block content %}
+<header class="home-header"><h1>Xin chào!</h1><div class="role-chip">{% if request.user.role_id == 'CH' %}{% include 'partials/icon.html' with icon='store' %}{% else %}{% include 'partials/icon.html' with icon='user' %}{% endif %}{{ role_name }}</div><p>Chúc bạn một ngày làm việc hiệu quả.</p></header>
+<main class="home-main role-{{ request.user.role_id }}"><h2>Công việc của bạn</h2><nav class="feature-list" aria-label="Công việc của bạn">{% for item in features %}<a class="feature-card" href="{% url 'feature' item.key %}"><span class="feature-icon">{% include 'partials/icon.html' with icon=item.icon %}</span><span>{{ item.label }}</span><span class="feature-chevron">{% include 'partials/icon.html' with icon='chevron' %}</span></a>{% endfor %}</nav>
+<p class="permission-note">{% include 'partials/icon.html' with icon='info' %}<span>Các chức năng được hiển thị theo quyền<br>của tài khoản.</span></p>
+{% if not show_logout or request.user.role_id != 'BH' %}<a class="button button-outline logout-button" href="{% url 'logout' %}">{% include 'partials/icon.html' with icon='logout' %}Đăng xuất</a>{% endif %}</main>
+{% if show_logout %}{% include 'partials/logout_dialog.html' %}{% endif %}
+{% if logout_error %}<div class="logout-error" role="alert">{% include 'partials/icon.html' with icon='info' %}<strong>Có lỗi xảy ra</strong></div>{% endif %}
+{% endblock %}

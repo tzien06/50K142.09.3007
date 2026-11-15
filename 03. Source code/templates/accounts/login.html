@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+{% block title %}Đăng nhập · NT Dried Seafood{% endblock %}
+{% block content %}
+<header class="login-brand"><p>CỬA HÀNG HẢI SẢN KHÔ</p><h2>NT DRIED SEAFOOD</h2></header>
+<main class="login-main"><h1>Đăng nhập</h1><p class="login-subtitle">Nhập thông tin tài khoản để tiếp tục.</p>
+<form method="post" novalidate class="login-form">{% csrf_token %}
+<div class="login-field"><label for="id_phone">Tên đăng nhập</label><div class="login-input {% if form.phone.errors or form.non_field_errors %}invalid{% endif %}">{% include 'partials/icon.html' with icon='phone' %}<input id="id_phone" name="phone" type="tel" inputmode="numeric" autocomplete="username" maxlength="10" value="{{ form.phone.value|default_if_none:'' }}" placeholder="Nhập số điện thoại" required aria-describedby="phone-help" {% if form.phone.errors or form.non_field_errors %}aria-invalid="true"{% endif %}></div>
+<p id="phone-help" class="input-help {% if form.phone.errors %}field-error{% endif %}">{% if form.phone.errors %}ⓘ {{ form.phone.errors.0 }}{% else %}Tên đăng nhập là số điện thoại.{% endif %}</p></div>
+<div class="login-field"><label for="id_password">Mật khẩu</label><div class="login-input {% if form.password.errors or form.non_field_errors %}invalid{% endif %}">{% include 'partials/icon.html' with icon='lock' %}<input id="id_password" name="password" type="password" autocomplete="current-password" placeholder="Nhập mật khẩu" required {% if form.password.errors or form.non_field_errors %}aria-invalid="true"{% endif %} {% if form.password.errors %}aria-describedby="password-error"{% endif %}><button type="button" class="icon-button password-toggle" aria-label="Hiện mật khẩu" aria-pressed="false">{% include 'partials/icon.html' with icon='eye' %}</button></div>{% if form.password.errors %}<p class="input-help field-error" id="password-error">ⓘ {{ form.password.errors.0 }}</p>{% endif %}</div>
+{% if form.non_field_errors %}<div class="login-error">{% include 'partials/notice.html' with error=True text=form.non_field_errors.0 %}</div>{% endif %}
+<button class="button login-submit" type="submit">Đăng nhập</button></form>
+<footer class="login-support">{% include 'partials/icon.html' with icon='info' %}<p>Sử dụng tài khoản do Chủ cửa hàng cấp.<br>Liên hệ Chủ cửa hàng khi cần hỗ trợ.</p></footer></main>
+{% endblock %}

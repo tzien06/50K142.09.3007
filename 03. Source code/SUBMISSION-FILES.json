@@ -1,0 +1,2190 @@
+{
+  "archive_root": "NT_Dried_Seafood",
+  "baseline_commit": "3ee177d2332dd4a27c59c0e2fdc4194c4acc6c77",
+  "branch": "release/final-submission",
+  "created_utc": "2026-11-14T19:01:53.614908+00:00",
+  "source_state": "Reviewed working tree including explicit uncommitted Prompt 11 deliverables.",
+  "files": [
+    {
+      "path": ".env.example",
+      "bytes": 1184,
+      "sha256": "f05b85c96582bb04e51e9dc2116af5ef9ae84b7e58b198ea36a8bd171077e047"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 171,
+      "sha256": "ab2103b74a8c30b3b78f344b10ca5aa9f58560eb66ee923f2ff1400fcd12d2f2"
+    },
+    {
+      "path": ".python-version",
+      "bytes": 5,
+      "sha256": "7b55f8e67b5623c4bef3fa691288da9437d79d3aba156de48d481db32ac7d16d"
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 4502,
+      "sha256": "8e8fd218a8a81a09569e055f6121b70a9162397605830b40a175fba5085561de"
+    },
+    {
+      "path": "README.md",
+      "bytes": 13374,
+      "sha256": "e53e658b7f84fe94ae93475d1fefb4f4b95d0218a7c55c47df095784aab8c869"
+    },
+    {
+      "path": "accounts/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "accounts/forms.py",
+      "bytes": 2760,
+      "sha256": "bf8852a58fee0d5f393a09a4ab312a6b584c634b011b7255f6ffc4ea593bad3a"
+    },
+    {
+      "path": "accounts/management_views.py",
+      "bytes": 3688,
+      "sha256": "f754fe4f0b3b1761aa9be1f1ac1c4e759890602bc1b6482cd4854c183fe55176"
+    },
+    {
+      "path": "accounts/migrations/0001_initial.py",
+      "bytes": 4381,
+      "sha256": "b6132213ccbdc2458167e93c97370c6e03d1c2b4270aeded5c6237aadf11eb2f"
+    },
+    {
+      "path": "accounts/migrations/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "accounts/models.py",
+      "bytes": 2352,
+      "sha256": "d27a62b26acaeca63ee23e2e74525b8ee89a5c9cc86030d3192e1e712c724299"
+    },
+    {
+      "path": "accounts/permissions.py",
+      "bytes": 901,
+      "sha256": "0885e8dc37706d4d4fd382bf7cd7c382da39df629ac1971ac422b5e041a6c86e"
+    },
+    {
+      "path": "accounts/services.py",
+      "bytes": 909,
+      "sha256": "06b758fd1187b97fa858a141115ea6eaf253409a939014a985f49d238fd4ff82"
+    },
+    {
+      "path": "accounts/tests.py",
+      "bytes": 11728,
+      "sha256": "7d4557860eb8d6e9cd12295ca9d95fcf40d79e400291a959a2c79ac9b355a6b5"
+    },
+    {
+      "path": "accounts/urls.py",
+      "bytes": 335,
+      "sha256": "cceec7331fa73df7a132662335705b7283421303455f48b39ffd207584241fee"
+    },
+    {
+      "path": "accounts/views.py",
+      "bytes": 1887,
+      "sha256": "6d1e17b976a0176aa502ecc434e1c266fc427a6cf2a7cef6f47c305327634dca"
+    },
+    {
+      "path": "catalog/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "catalog/codes.py",
+      "bytes": 1026,
+      "sha256": "8680a2a439dfed9a82d86c7fab427cd059a8a8aee4024a98daa1590d168b072a"
+    },
+    {
+      "path": "catalog/constants.py",
+      "bytes": 339,
+      "sha256": "53c424ae2f7f40c84079866f936b5ee5107641806ea9e13a0c87ac1ec54833f5"
+    },
+    {
+      "path": "catalog/forms.py",
+      "bytes": 4649,
+      "sha256": "676b38f32f1f3ca038268367893cf9c8dcb4a2bd7edbe625c552e7423a49aad4"
+    },
+    {
+      "path": "catalog/migrations/0001_initial.py",
+      "bytes": 6785,
+      "sha256": "2f01362517752af0e1d5dd737bcb7e19618400d0ffb207b816f9fdebe42847b5"
+    },
+    {
+      "path": "catalog/migrations/0002_remove_pricehistory_id_pricehistory_code.py",
+      "bytes": 770,
+      "sha256": "4977731c700ff3762c136f886df35326564b2d08d37ce898ad2f4785badc9969"
+    },
+    {
+      "path": "catalog/migrations/0003_product_name_key.py",
+      "bytes": 878,
+      "sha256": "f82b5c3ceb9a612def37ab88dc1683175264f09013011be30ea35f5f70ed28ec"
+    },
+    {
+      "path": "catalog/migrations/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "catalog/models.py",
+      "bytes": 4204,
+      "sha256": "c7dd2b3f8df5c47cd2819ca9ee3045eb62722313f57024f5eb7c1cab5941f6d0"
+    },
+    {
+      "path": "catalog/selectors.py",
+      "bytes": 1222,
+      "sha256": "7e927035c9105f073b4ac9c4fd53cdf59a770714685127ab4d6a2701712f6da4"
+    },
+    {
+      "path": "catalog/services.py",
+      "bytes": 2509,
+      "sha256": "5eaf063f9af40b35640347c9d67fa954f69f07a8a132c866983a423dc0d385cd"
+    },
+    {
+      "path": "catalog/tests.py",
+      "bytes": 25074,
+      "sha256": "c07bebdb8833df8ef9c8552bc87b1cd9f518b1adc6ff435716da1546da675d7c"
+    },
+    {
+      "path": "catalog/urls.py",
+      "bytes": 457,
+      "sha256": "300eb27ae5106309f13c1a69202e0a561e85e54d80feb4cdca924c85355aade0"
+    },
+    {
+      "path": "catalog/views.py",
+      "bytes": 10627,
+      "sha256": "3d7d7e20015d54a9c780dc1d65126dbf0a0b002fe66044ac22e3fa19f2df3f6e"
+    },
+    {
+      "path": "config/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "config/settings.py",
+      "bytes": 5258,
+      "sha256": "06b3064f9b50744d9b84a9da0984d74b150ae3e5c4c5001da6296584de48a0dc"
+    },
+    {
+      "path": "config/urls.py",
+      "bytes": 746,
+      "sha256": "e6444a8eb300f1ae4f63ae7efa91458492cd973d5e3ca51118b947c1e5f60e5a"
+    },
+    {
+      "path": "config/wsgi.py",
+      "bytes": 165,
+      "sha256": "eae3ca58dd999ba3acca85130f6c2fbae3b7a511850b0bb692c9073c0d8a21d0"
+    },
+    {
+      "path": "core/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "core/codes.py",
+      "bytes": 1138,
+      "sha256": "6978aeb6bc2269289fd59d75e1dbd596d35d0b76428144f669f970146749e0c4"
+    },
+    {
+      "path": "core/draft_policy.py",
+      "bytes": 2275,
+      "sha256": "e762cb942bf490e9c9dc2575b0daa3d93e61c75b3bad7b90125b67db1f256753"
+    },
+    {
+      "path": "core/draft_selectors.py",
+      "bytes": 398,
+      "sha256": "acfef7ff53ddc123eb57ee5567f38132d20c7ad9a7a2cf6afe249009d66963d0"
+    },
+    {
+      "path": "core/draft_services.py",
+      "bytes": 669,
+      "sha256": "5674cfd38bf33fd0ab66dbd6e64eaf307b6e38be1b46c6b4e8125bd20f9ae346"
+    },
+    {
+      "path": "core/draft_views.py",
+      "bytes": 1783,
+      "sha256": "dad5f03a59d52b92d7c7467a4aeeb9ca2f6a3b671d3daa4425d9fd96a88fcfe7"
+    },
+    {
+      "path": "core/drafts.py",
+      "bytes": 1638,
+      "sha256": "64792432848f4ea9d89395d73da829c0c8604057aa232841274813b9a7e15b3d"
+    },
+    {
+      "path": "core/management/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "core/management/commands/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "core/management/commands/backup_db.py",
+      "bytes": 4332,
+      "sha256": "6d3caa94fa5018a1a7679f14acd1643b57dddad64a71d08d7395e4d0f506f76a"
+    },
+    {
+      "path": "core/management/commands/bootstrap_prod.py",
+      "bytes": 2360,
+      "sha256": "9c11a17b917df4b797f5b1f83a3114acb6b47204f5f6d1d28521195a24786607"
+    },
+    {
+      "path": "core/management/commands/seed_demo.py",
+      "bytes": 4089,
+      "sha256": "8296f8bf43e83ada8d7f1c0d2ac8db9c268321718e924471e0405394ea7f7af6"
+    },
+    {
+      "path": "core/migrations/0001_initial.py",
+      "bytes": 2988,
+      "sha256": "5f3f32369c65c8a84074e2a6d1baafee4b25693f576ae0369ef375e6d1aa13eb"
+    },
+    {
+      "path": "core/migrations/0002_identifiersequence.py",
+      "bytes": 589,
+      "sha256": "94b38418af0a6f986dbb9ab6f6b1e91c3db591d5d92ffe1de8e0ca8341e7ff28"
+    },
+    {
+      "path": "core/migrations/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "core/models.py",
+      "bytes": 1283,
+      "sha256": "26e1591ea6ca76e79a1bb48f9872cfc308824ed9affc28f6991ea42c27c5eb30"
+    },
+    {
+      "path": "core/navigation.py",
+      "bytes": 1532,
+      "sha256": "acfa6cfd91a546961c0ca237f5cafac37b5ec9e28a5f7e3e4b38199f945af653"
+    },
+    {
+      "path": "core/test_architecture.py",
+      "bytes": 9483,
+      "sha256": "2f11b18b194ebc49049b7013fa3e00e687fb538e949bdbf3297773b9f79075e7"
+    },
+    {
+      "path": "core/test_deployment.py",
+      "bytes": 9073,
+      "sha256": "68179784bd9ac7bc805ef873d55daa49a1a1661742ad207e91b5aff5a86e597e"
+    },
+    {
+      "path": "core/test_integration.py",
+      "bytes": 10686,
+      "sha256": "a8cf41f9345bb629710f393c656dc75528274bf0b7ed55d53ecbed2870916c23"
+    },
+    {
+      "path": "core/test_packaging.py",
+      "bytes": 3889,
+      "sha256": "2ded12e7184827c4353d692644da82d0759afea11877cc1f2963b3409e3550ed"
+    },
+    {
+      "path": "core/test_reliability.py",
+      "bytes": 8572,
+      "sha256": "7cac92cbc7f4b6801093dc9446a29e43b83c21814f50a6395ae34e417cfa5847"
+    },
+    {
+      "path": "core/tests.py",
+      "bytes": 15512,
+      "sha256": "a47c419264baf800b1b540ce9fe55ad996f90b4931e36f0b150a9921b94f05c1"
+    },
+    {
+      "path": "core/text.py",
+      "bytes": 204,
+      "sha256": "2b26ba23ff0ab67bf418c727a0ad45944723d0b9655d145c6594987f48dd1bab"
+    },
+    {
+      "path": "core/transactions.py",
+      "bytes": 947,
+      "sha256": "9501f750a75be13d885dc8eb49f3e7ba1b554e57f6ee2acea7264dd8c67bf68e"
+    },
+    {
+      "path": "core/validators.py",
+      "bytes": 292,
+      "sha256": "c1e4ac5071985d0a8b94bdaa375e3367540740565ffac03c4b6eb416dc86cdb3"
+    },
+    {
+      "path": "core/views.py",
+      "bytes": 1855,
+      "sha256": "b67aba6205c582f86d8fa1e946bc07aac3ac8d8a58e719e37545135b01df1491"
+    },
+    {
+      "path": "customers/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "customers/constants.py",
+      "bytes": 227,
+      "sha256": "a64e2a0664c5190a6abcc55708ef6725a10ede7964823623ab0bb85ea5d4ad3e"
+    },
+    {
+      "path": "customers/forms.py",
+      "bytes": 3107,
+      "sha256": "062aaa60d7494ab7080e25362f6002339bdb7851e19c4a731ba7be643bf0cd1e"
+    },
+    {
+      "path": "customers/migrations/0001_initial.py",
+      "bytes": 2231,
+      "sha256": "0b9670e96e26ae2bfd71b389bd7ab8b9c3ec3c835dfc2f1a779dd28230853721"
+    },
+    {
+      "path": "customers/migrations/0002_customer_name_key.py",
+      "bytes": 719,
+      "sha256": "c20a5cd8593817119b40bbdd598e3670b411881695abc64efd505edd62683056"
+    },
+    {
+      "path": "customers/migrations/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "customers/models.py",
+      "bytes": 1354,
+      "sha256": "70321239fa511aa7a79c57b97d9f5eb118853d1c41c96502f745ab7acb8ad9f1"
+    },
+    {
+      "path": "customers/selectors.py",
+      "bytes": 1667,
+      "sha256": "7b2615e4ce7aa7262cbcbecdfe79d9f0aeaff6e1969b776059f7e6ffa8e279d7"
+    },
+    {
+      "path": "customers/services.py",
+      "bytes": 1782,
+      "sha256": "18f5e10cbbd2c178c2da6931d87fded8b73186d7d14be665b030ad96b70994e9"
+    },
+    {
+      "path": "customers/tests.py",
+      "bytes": 18599,
+      "sha256": "9122abaefa3ddcd130bd3e9ba963abc5a171b87a254ce23753c836208684ab03"
+    },
+    {
+      "path": "customers/urls.py",
+      "bytes": 474,
+      "sha256": "eb62ac9c9356695c5cbc9d9f87bb2f31a97845c0b3555867d82e7a63a36a4aaf"
+    },
+    {
+      "path": "customers/views.py",
+      "bytes": 8988,
+      "sha256": "96f4eacaf38485f02fbef79e0ff387657ca8811c4623abdcf84852b00680edb2"
+    },
+    {
+      "path": "docs/BACKUP.md",
+      "bytes": 3418,
+      "sha256": "7319bfd7dadf1bdbec3dc19c1edc3ebeeb94fd0683272e1a382d2e47109bdeff"
+    },
+    {
+      "path": "docs/DEPLOYMENT_REVIEW.md",
+      "bytes": 7152,
+      "sha256": "dfa3957833ff804c790ed428f1305100f842e7a0266008cc92631894b1be2bc0"
+    },
+    {
+      "path": "docs/DESIGN.md",
+      "bytes": 11191,
+      "sha256": "5450a61b83be185e94c387d917fa4ad2d84a2c01b446b7fa01d04e2872ee96c6"
+    },
+    {
+      "path": "docs/FULL_REVIEW_LATEST.md",
+      "bytes": 15772,
+      "sha256": "9bcfbbb072b9fc7e640fb36d7604448851ba3f9894a37732e1550ea297db79e2"
+    },
+    {
+      "path": "docs/NFR_REVIEW.md",
+      "bytes": 6000,
+      "sha256": "a22b2d477149b4551170990a9ec527a802009ab0d94a7981f719982acbe7a483"
+    },
+    {
+      "path": "docs/OPEN_QUESTIONS.md",
+      "bytes": 19351,
+      "sha256": "07acbcddd13543dafe4ba114e1d17c2b1eb8c88d27fdf41272009604c577b6fd"
+    },
+    {
+      "path": "docs/SCREENS_INDEX.md",
+      "bytes": 15785,
+      "sha256": "826df3934b9b9eac5a0287582cd1cba9528822a0bb35f3aed93e407a72fadeb5"
+    },
+    {
+      "path": "docs/SRS_FULL.md",
+      "bytes": 322448,
+      "sha256": "2ee48225dbd5999cf9af02968bc192b51340cf82fe2916b94817930ae30b74ab"
+    },
+    {
+      "path": "docs/SRS_SUMMARY.md",
+      "bytes": 21164,
+      "sha256": "670ef46ef6762173a8d2e4b13f00c54481367df45e11523dad2c285af4e493c5"
+    },
+    {
+      "path": "docs/UI_AUDIT_ALL.md",
+      "bytes": 42847,
+      "sha256": "665db2e7c0414d674b199fcad4e4de0584fec36bd1f56828e41f48c1a1a43e7c"
+    },
+    {
+      "path": "docs/UI_REVIEW.md",
+      "bytes": 5186,
+      "sha256": "6ba8b8b449cbb1ea4f38f421d18259953e67931aee957a925e1bb3d7b543dc40"
+    },
+    {
+      "path": "docs/UI_REVIEW_ACCOUNTS.md",
+      "bytes": 5246,
+      "sha256": "2a336de498296a5d7ee8edbca49d5c6f2788c404e3e6802cdb59f3b75ba66628"
+    },
+    {
+      "path": "docs/UI_REVIEW_CUSTOMERS.md",
+      "bytes": 7229,
+      "sha256": "3db99c9b5cf007c8d646a7a0cd35265af9eba8cb7b212810bfae7b0322e25922"
+    },
+    {
+      "path": "docs/UI_REVIEW_INVENTORY.md",
+      "bytes": 3743,
+      "sha256": "ff201323f68c1c8bd06615be728153914372081af081c7e7859d628a282d52e0"
+    },
+    {
+      "path": "docs/UI_REVIEW_ORDERS.md",
+      "bytes": 6342,
+      "sha256": "e40cabb86bb01ebf7fbc5674171658c0e5ab6649d9e11802eb035a030919eec2"
+    },
+    {
+      "path": "docs/UI_REVIEW_PRODUCTS.md",
+      "bytes": 8139,
+      "sha256": "b6bf086b9d619ba89ac666852ebca0ffe6ec3ee3564e90870868805b8895f7a9"
+    },
+    {
+      "path": "docs/UI_REVIEW_REPORTS.md",
+      "bytes": 3720,
+      "sha256": "0256b69cde678572245f30cf7c4489166661169cd83320be893d0dff1b14af05"
+    },
+    {
+      "path": "docs/architecture/api-inventory.md",
+      "bytes": 11454,
+      "sha256": "72c063b315b397873853a7a594936b3ad5da3c1a895198aa75e7fb89ad75eb62"
+    },
+    {
+      "path": "docs/architecture/current-architecture.md",
+      "bytes": 14211,
+      "sha256": "655b325c163df855ead1f102c07b76d6815b55740185a3d91f160ff65fa82d15"
+    },
+    {
+      "path": "docs/architecture/dependency-analysis.md",
+      "bytes": 15208,
+      "sha256": "3f8a539ca7322b9a21cee0c37c1f882317ed8013658aa0a403008b796a3a2cac"
+    },
+    {
+      "path": "docs/architecture/module-contracts.md",
+      "bytes": 26840,
+      "sha256": "223b3bc9eaff18d219c00ea0e98a8464c02e8045e2fc4db5b98701a0b15196fa"
+    },
+    {
+      "path": "docs/architecture/module-responsibilities.md",
+      "bytes": 12783,
+      "sha256": "eb6df6ed2e708664f2eeafd164de7566d189ae5db98508b68bd3e2e212f34b2e"
+    },
+    {
+      "path": "docs/architecture/refactor-10c-report.md",
+      "bytes": 10215,
+      "sha256": "d1e813801fa2ccf2c62073a1cfa8aaf5318da64fea6077533aa8ff9a52c55380"
+    },
+    {
+      "path": "docs/architecture/refactor-acceptance.md",
+      "bytes": 13010,
+      "sha256": "b68431f8cb4609b3c05af09bf1bd558ab9d0e0109586b7698ad6e2299e82fdba"
+    },
+    {
+      "path": "docs/architecture/refactor-dependencies.md",
+      "bytes": 12671,
+      "sha256": "7920e87fcf3843bd6254875594243e16fbab773551174f17ca9fe23552aeeb37"
+    },
+    {
+      "path": "docs/architecture/refactor-plan.md",
+      "bytes": 16585,
+      "sha256": "78a6f6116267f5177881cf5265819a300db5ac703febdf8a1cd7f87ee48285eb"
+    },
+    {
+      "path": "docs/architecture/team-ownership.md",
+      "bytes": 8581,
+      "sha256": "dbc684a144c82a473a61fa4f146ed088f4aedb63b2e7502c720e594938aad413"
+    },
+    {
+      "path": "docs/screens/A1.1_danh-sach-san-pham.png",
+      "bytes": 45221,
+      "sha256": "665013f3a3c9d560140a00006e9e5e59f20656c7ffa512e6a712c831eda847fd"
+    },
+    {
+      "path": "docs/screens/A1.2_ket-qua-tim-kiem.png",
+      "bytes": 30758,
+      "sha256": "97a056fb1abf79032e5e4a1e2d8ef10a73a176b6c3ad1ececc62ff08abf4b7e8"
+    },
+    {
+      "path": "docs/screens/A1.3_khong-tim-thay.png",
+      "bytes": 16631,
+      "sha256": "ea480747d47e1781e34c89e8dd335fff956d585bef989e477f65236c2df20d74"
+    },
+    {
+      "path": "docs/screens/A1.4_khong-tai-duoc-danh-sach.png",
+      "bytes": 18916,
+      "sha256": "8b67a176cf7d7b9094458dc5d702e110786d9a7ae885056296493cf60a2656f8"
+    },
+    {
+      "path": "docs/screens/A1.5_chi-tiet-san-pham-chu-cua-hang.png",
+      "bytes": 33879,
+      "sha256": "26a88bf6dd7bfc3feb75b9dd9a38fccf17c75fd909ae36962b71bff59f740183"
+    },
+    {
+      "path": "docs/screens/A1.6_chi-tiet-san-pham-nhan-vien.png",
+      "bytes": 31480,
+      "sha256": "6476681997b70aadae02b1f481ceb8e5b1c3b74d05cb8cbe286c29e7aa3941a3"
+    },
+    {
+      "path": "docs/screens/A2.1_form-them-san-pham.png",
+      "bytes": 34762,
+      "sha256": "6905c90937a3a71fbcf91d2f221c76c88bcdd82b7899409799be7fa752bb86fe"
+    },
+    {
+      "path": "docs/screens/A2.2_bo-trong-truong-bat-buoc.png",
+      "bytes": 45118,
+      "sha256": "317abaea314cd2f73a88c2d801fb29d934fbf67d2a2c3e9791622789141d8956"
+    },
+    {
+      "path": "docs/screens/A2.3_nhap-sai-thong-tin.png",
+      "bytes": 40017,
+      "sha256": "0898924063d9679c18a036b36f5d7771ba4f5e3a83e15059280b92d1646819dd"
+    },
+    {
+      "path": "docs/screens/A2.4_loi-ket-noi-khi-luu.png",
+      "bytes": 36136,
+      "sha256": "11d367dfa66e288c3e79c544f43684373e0ef943ca1b11a7a153f321b78ac1ec"
+    },
+    {
+      "path": "docs/screens/A2.5_them-thanh-cong.png",
+      "bytes": 48018,
+      "sha256": "4e83d27a5f7ceb65ed78a878929374557e6fb7d2e1073ada26c73dcdb6729a08"
+    },
+    {
+      "path": "docs/screens/A3.1_form-sua-nut-luu-vo-hieu.png",
+      "bytes": 31374,
+      "sha256": "ba27a854d531533817c385994d44faab394443e3f233f9bedc33bd4b8071cc80"
+    },
+    {
+      "path": "docs/screens/A3.1_xac-nhan-xoa.png",
+      "bytes": 42588,
+      "sha256": "3f53a206909a8df3cb1d66b84a93603889029ba16aae109c9a4d2220157c5207"
+    },
+    {
+      "path": "docs/screens/A3.2_da-chinh-sua-nut-luu-bat.png",
+      "bytes": 31265,
+      "sha256": "25f8195280fc7f47b3ecd2bdfe9bc5482983c3e607c25beaeec5745deb9161f6"
+    },
+    {
+      "path": "docs/screens/A3.2_xoa-thanh-cong.png",
+      "bytes": 47417,
+      "sha256": "5b4d7aa7215fe5eafc44e53c6bf5adeff936e55e0c5a66ac05cb101d7d2c38bd"
+    },
+    {
+      "path": "docs/screens/A3.3_nhap-sai-thong-tin.png",
+      "bytes": 36064,
+      "sha256": "d032d624ddc026b5d7f5a76f0b4d92c0bf404e242badbbf2f9016af20f23c63a"
+    },
+    {
+      "path": "docs/screens/A3.3_san-pham-trong-don-dang-xu-ly.png",
+      "bytes": 41601,
+      "sha256": "5ddbe575a6693fc43859b37d95848f4b4d1b9fdc84c59c243b6e2db1a42d24e6"
+    },
+    {
+      "path": "docs/screens/A3.4_loi-ket-noi-khi-luu.png",
+      "bytes": 33710,
+      "sha256": "b90fa9f118f9e8c7d466edfb14a52de032fc764b65616d63d1be22ff63be9938"
+    },
+    {
+      "path": "docs/screens/A3.4_loi-ket-noi-khi-xoa.png",
+      "bytes": 47796,
+      "sha256": "b479aa81b2ab11b7a540bd70dcd614391fe35c1ecec85cb3288e4591122848ac"
+    },
+    {
+      "path": "docs/screens/A3.5_cap-nhat-thanh-cong.png",
+      "bytes": 48570,
+      "sha256": "7309711db40f9b568d2625019dc43454f721677db4baa2ce05ee584980174e97"
+    },
+    {
+      "path": "docs/screens/B1.10_bam-nut-huy-o-b1-8.png",
+      "bytes": 33538,
+      "sha256": "ce83cf20a592eeed8d9605130355fcfa029a035fa2e9d9800b33fa0e5cb1064b"
+    },
+    {
+      "path": "docs/screens/B1.1_danh-sach-tai-khoan.png",
+      "bytes": 33535,
+      "sha256": "16a501995f4ee4a2748800cae1ef51850ff98f571db03f2349b2335ec96a4a85"
+    },
+    {
+      "path": "docs/screens/B1.2_them-tai-khoan.png",
+      "bytes": 36687,
+      "sha256": "447c5261787e07f9354758f34a67a30a510cf943c3e6313a72a1c1f163366569"
+    },
+    {
+      "path": "docs/screens/B1.3_loi-bo-trong.png",
+      "bytes": 42310,
+      "sha256": "3d6c2a69479c43be64946c3361222cc55712397e93ea6fba7c179bf551d7beb3"
+    },
+    {
+      "path": "docs/screens/B1.4_trung-ten-dang-nhap.png",
+      "bytes": 35725,
+      "sha256": "5e9f8d940553fa7cb43a505583befebcd995db04b2887c38f8af653e864ac4d1"
+    },
+    {
+      "path": "docs/screens/B1.5_loi-luu-tai-khoan.png",
+      "bytes": 37862,
+      "sha256": "2bc209d87a6cf5a118afff662da423d29a5c71b51013fc2d894d68360e1a46b1"
+    },
+    {
+      "path": "docs/screens/B1.6_them-thanh-cong.png",
+      "bytes": 42566,
+      "sha256": "7b92d2cba13e036b945ce28a3265bafa7864cc47893a34ccdf839a5c5b5c2590"
+    },
+    {
+      "path": "docs/screens/B1.7_chon-xoa-tai-khoan-tiep-tuc-tu-b1-1.png",
+      "bytes": 33575,
+      "sha256": "69c26ba004397af7fbeac2e93c3fa86b6712eea5051ff9bfbe03aa53d7591e9f"
+    },
+    {
+      "path": "docs/screens/B1.8_hien-thi-hop-thoai-xac-nhan-xoa.png",
+      "bytes": 41476,
+      "sha256": "5c9c59e37a35798692fa898a4f82b7f46116de5cba0526155370641b5dc48d2b"
+    },
+    {
+      "path": "docs/screens/B1.9_xoa-thanh-cong.png",
+      "bytes": 30844,
+      "sha256": "3d7a752e6430f47aee6ba3f32d5a75072c49c9c5007acff17d557bec33f2d4ff"
+    },
+    {
+      "path": "docs/screens/C.01_bo-loc-bao-cao.png",
+      "bytes": 24286,
+      "sha256": "85b6fc9b5561cd788dcb2ba6fe8e9ac13d1e9388e8e51d02b30c8911e9af0001"
+    },
+    {
+      "path": "docs/screens/C.02_chon-theo-tuan.png",
+      "bytes": 24289,
+      "sha256": "64ab677b14bc3f96cd8013ba1e8b9b01a8d61732731a10ec22ee094e64dad707"
+    },
+    {
+      "path": "docs/screens/C.03_chon-theo-quy.png",
+      "bytes": 24246,
+      "sha256": "f68fb33ba2f4a06fa2547eca7a02c4705c9ac7f5b076e61d97aa0fd42306ef42"
+    },
+    {
+      "path": "docs/screens/C.04_chon-khoang-ngay-cu-the.png",
+      "bytes": 25548,
+      "sha256": "f2b54e2b60ed7feb63ac3c0c1a701c5a9c4ced49702770b33eedb860e2b0556c"
+    },
+    {
+      "path": "docs/screens/C.05_chon-san-pham.png",
+      "bytes": 31857,
+      "sha256": "1f180b5101c88b431bbbecd0d5d9dc326a9ce7927cf28f954d1a6c668d74e354"
+    },
+    {
+      "path": "docs/screens/C.06_chon-nhom-khach-hang.png",
+      "bytes": 37328,
+      "sha256": "9359ba8347e86d02510ddecddf50b838df8234a60e07f1f4e128785e6b6d1d30"
+    },
+    {
+      "path": "docs/screens/C.07_da-chon-du-dieu-kien.png",
+      "bytes": 22010,
+      "sha256": "4e2b818ad81e5d1b4786a6f14094cd05fe8a91e7154137936ae78a10912accfe"
+    },
+    {
+      "path": "docs/screens/C.08_ket-qua-bao-cao.png",
+      "bytes": 40034,
+      "sha256": "d3da0d4a54b2d1736d0db869ca8745b5b1191d23dd08a7fdf2b7eff6c609db6f"
+    },
+    {
+      "path": "docs/screens/C.09_xuat-excel-thanh-cong.png",
+      "bytes": 42592,
+      "sha256": "08a8100b885ab6276f7e4048b682125d4440f1940829be1099ee602421c0c984"
+    },
+    {
+      "path": "docs/screens/C.10_khong-co-du-lieu-7a.png",
+      "bytes": 26461,
+      "sha256": "fb20085a4c2a406b55c2f3161a2252e0622c632eac8ee635af480109b4c44a06"
+    },
+    {
+      "path": "docs/screens/C.11_huy-bo-loc-thanh-cong-6a.png",
+      "bytes": 25269,
+      "sha256": "9183e428356334b5e7f6801fb44cfa9ecbe2f35c506f8c59cd6853586fe1c08a"
+    },
+    {
+      "path": "docs/screens/D.1.01_danh-sach-khach-hang.png",
+      "bytes": 54737,
+      "sha256": "41d404bb7c44b70a6543faed57c9d7c3494dbdce4075bb1016fdfaceb2976f73"
+    },
+    {
+      "path": "docs/screens/D.1.02_nhap-tu-khoa-ten.png",
+      "bytes": 37737,
+      "sha256": "59b174478931a953df707b05851c06dfe3ac97c92d1a69ce625d8fe9dfeeb45b"
+    },
+    {
+      "path": "docs/screens/D.1.03_nhap-sdt.png",
+      "bytes": 38334,
+      "sha256": "b8b7e8900bf58cd9c1dc644dea2449dc7a822fc6b305dfb926dff270063b37f7"
+    },
+    {
+      "path": "docs/screens/D.1.04_chon-theo-nhom-kh.png",
+      "bytes": 43906,
+      "sha256": "7b4c150349b9e1a006f84d62bdcd29fb655fba2f471f04cc257203ac60bc821d"
+    },
+    {
+      "path": "docs/screens/D.1.05_ket-qua-tim-kiem-theo-ten.png",
+      "bytes": 23384,
+      "sha256": "f2e081851b03720a7558527db7bb954ec3f1dfa4c158e8f970fd0e6dd7882f39"
+    },
+    {
+      "path": "docs/screens/D.1.06_ket-qua-tim-kiem-theo-sdt.png",
+      "bytes": 32662,
+      "sha256": "5e0f6f7dae4d78829d4ec2e62a44df56c04cf86efc171bb5613997574d7a2aec"
+    },
+    {
+      "path": "docs/screens/D.1.07_ket-qua-loc-theo-nhom.png",
+      "bytes": 32326,
+      "sha256": "3f3807ba8a95c0564456e29610ceb7c03629c6056b38c3525d533a06ddd76ca5"
+    },
+    {
+      "path": "docs/screens/D.1.08_khong-tim-thay-kh-5b.png",
+      "bytes": 18824,
+      "sha256": "5350d99577d3fb5cbfde76d48d6a8a689a4a2e50c358e16b95b8fa0fa94486c4"
+    },
+    {
+      "path": "docs/screens/D.1.09_khong-tai-duoc-du-lieu-2a.png",
+      "bytes": 21282,
+      "sha256": "1cadee52eae6c607747bb50721b38ec343ffb18787dc3f5dd86e471c2ed6698e"
+    },
+    {
+      "path": "docs/screens/D.1.10_loi-tim-kiem-5a.png",
+      "bytes": 19484,
+      "sha256": "d7ed97305b10c7ca698ea86368b8c4842558c01d86ebe692b73bb55146651fdc"
+    },
+    {
+      "path": "docs/screens/D.1.11_chi-tiet-khachh-hang.png",
+      "bytes": 27460,
+      "sha256": "3777d694d191d2636baca632bd423ecd58a47e1db38c59a7b2c6cf30ad279eb8"
+    },
+    {
+      "path": "docs/screens/D.1.12_danh-sach-khach-hang.png",
+      "bytes": 39397,
+      "sha256": "3d66f62100d8773396b7f7c7cb0476ec31283d94a7e3c6db48a339ff21cf936f"
+    },
+    {
+      "path": "docs/screens/D.1.13_nhap-ten.png",
+      "bytes": 38058,
+      "sha256": "727a6d64a36c6fadf508bf4205ea9c71fd3102d839b96e957e057dedd3ae1b08"
+    },
+    {
+      "path": "docs/screens/D.1.14_ket-qua-tim-theo-ten.png",
+      "bytes": 20959,
+      "sha256": "2e07459d75886a22fd8b0432e7319401f7f0b636c88b1cef9320657aac5a8078"
+    },
+    {
+      "path": "docs/screens/D.1.15_khong-tim-thay-khach-hang.png",
+      "bytes": 18824,
+      "sha256": "5350d99577d3fb5cbfde76d48d6a8a689a4a2e50c358e16b95b8fa0fa94486c4"
+    },
+    {
+      "path": "docs/screens/D.1.16_khong-tim-thay-du-lieu.png",
+      "bytes": 20640,
+      "sha256": "0dcff5f0ae509622cd5b8f16d567d6fa1e80d40823d3e40543f52ce60207d78c"
+    },
+    {
+      "path": "docs/screens/D.1.17_loi-tim-kiem.png",
+      "bytes": 18967,
+      "sha256": "ebee916413af8d3b8c7eb612fb29a9a7a72b6bd9805b9508eb3c770de820bfca"
+    },
+    {
+      "path": "docs/screens/D.1.18_chi-tiet-khach-hang-cua-nhan-vien.png",
+      "bytes": 19619,
+      "sha256": "c58624d2d7eb831aceba45b00131737798eb03a6a2f87af5c788122e4b35fe4a"
+    },
+    {
+      "path": "docs/screens/D.2.01_form-them-khach-hang.png",
+      "bytes": 28986,
+      "sha256": "f82c538c0630dd267230a64dcdc57209c380ea34a8ac3abe15ba787b99c1a77b"
+    },
+    {
+      "path": "docs/screens/D.2.02_nhap-thong-tin.png",
+      "bytes": 28620,
+      "sha256": "04e0551283f7061c19a02452b4f731ecdf6370d87a0f0f41226d54b2a133b266"
+    },
+    {
+      "path": "docs/screens/D.2.03_bo-trong-ten.png",
+      "bytes": 30918,
+      "sha256": "c77758a45a0cb0ed249b2e811aaa250e9ef5c555f29c1b113eeaa9a1a64207f5"
+    },
+    {
+      "path": "docs/screens/D.2.04_bo-trong-sdt.png",
+      "bytes": 30832,
+      "sha256": "44fb23c8c3a1a3f2d05c30d60e6dd5a2a9a04a9878384cd56f199bbab958981c"
+    },
+    {
+      "path": "docs/screens/D.2.05_bo-trong-ten-va-sdt.png",
+      "bytes": 33087,
+      "sha256": "4696cea15185a581fcb0eef087a7dd74a193ff8492ce6579d952b8e4c533eab3"
+    },
+    {
+      "path": "docs/screens/D.2.06_sdt-khong-du-10-chu-so.png",
+      "bytes": 32573,
+      "sha256": "e26c56965a1c7d9270cf902ebd8dd642ab71de9341befd9a9bae3a8ac736a941"
+    },
+    {
+      "path": "docs/screens/D.2.07_sdt-da-ton-tai.png",
+      "bytes": 32766,
+      "sha256": "6e6d508bbaa5edf262b6d8ee5ce5bff3d6c04dd4920fafd830c8d94ea3630720"
+    },
+    {
+      "path": "docs/screens/D.2.08_them-thanh-cong-chu-cua-hang.png",
+      "bytes": 42524,
+      "sha256": "7cf0225565f69aa9e053881963eccf910013d32993e0ff31d0ca94d77b4cd238"
+    },
+    {
+      "path": "docs/screens/D.2.09_them-thanh-cong-nhan-vien.png",
+      "bytes": 37904,
+      "sha256": "59e121701743f37ae5553553e0159cc00a6c3f47e6f831434b95a76ae07e903c"
+    },
+    {
+      "path": "docs/screens/D.2.10_nhan-huy.png",
+      "bytes": 28601,
+      "sha256": "9602acc6bfcea7ebe786fac88d1bf5c57a43a05395d143ef532014ca9abc37e9"
+    },
+    {
+      "path": "docs/screens/D.2.11_quay-lai-man-hinh-danh-sach-kh.png",
+      "bytes": 38809,
+      "sha256": "8a6697356b8b21cb8f379136160c3c1c0dc6ed970f78ae6b5e1201a18b955514"
+    },
+    {
+      "path": "docs/screens/D.3.01_form-sua-chu-cua-hang.png",
+      "bytes": 24881,
+      "sha256": "d57da63e7d95109ebbb330ceb9207a5b973d7a42806f5a99b783ca1ea4a322eb"
+    },
+    {
+      "path": "docs/screens/D.3.02_form-sua-nhan-vien.png",
+      "bytes": 26382,
+      "sha256": "d10806ab95fe08ac740c2f3ce854d21febc2e7667e79e597cb7ede7e7faddb7c"
+    },
+    {
+      "path": "docs/screens/D.3.03_chu-bo-trong-ten.png",
+      "bytes": 27513,
+      "sha256": "518b02bb31f86ce2eaa35c6b0472c76973dfa42b8d3753d9036a0083ad6a2517"
+    },
+    {
+      "path": "docs/screens/D.3.04_chu-bo-trong-sdt.png",
+      "bytes": 27143,
+      "sha256": "0e6ca25b2edd525c2e6f13158257a83f20b819e2bd4128063b64b7bf44256b6e"
+    },
+    {
+      "path": "docs/screens/D.3.05_chu-bo-trong-ten-va-sdt.png",
+      "bytes": 29706,
+      "sha256": "dbcb4d0579070161ce91cefe9dbeea55f161206ea0995b56ad14e11cbedee539"
+    },
+    {
+      "path": "docs/screens/D.3.06_chu-nhap-sai-yeu-cau-sdt.png",
+      "bytes": 26718,
+      "sha256": "bd9efbd8dabc9101bc8aaedf051ec9845c4e4a5cf2cb8825757f5db16990eb7b"
+    },
+    {
+      "path": "docs/screens/D.3.07_bi-trung-sdt.png",
+      "bytes": 27016,
+      "sha256": "3b2313b6eab68df84eeab2169adf088a0850987e88abfdc3a44e0f4f22ec8923"
+    },
+    {
+      "path": "docs/screens/D.3.08_bo-trong-ten.png",
+      "bytes": 28990,
+      "sha256": "213bb39ab26b54b1f4c67988446c0161377a677d40d06030e7cf1a43886b2ace"
+    },
+    {
+      "path": "docs/screens/D.3.09_cap-nhat-thanh-cong.png",
+      "bytes": 29783,
+      "sha256": "7713d548e788225381b15133459fbd52e536c9291f4c5bb8da7d3980f9207e9e"
+    },
+    {
+      "path": "docs/screens/D.3.10_cap-nhat-thanh-cong.png",
+      "bytes": 22920,
+      "sha256": "1d2128be97ea2432de55dae39aba0707a22346067da18c5aa9b614f6dc122a6f"
+    },
+    {
+      "path": "docs/screens/D.3.11_chu-nhan-huy.png",
+      "bytes": 25063,
+      "sha256": "4cc7d8aa81178abd3ba7644fc6584147d741b716e10862caea692a7766ed5ca9"
+    },
+    {
+      "path": "docs/screens/D.3.12_quay-lai-man-hinh-chi-tiet-kh.png",
+      "bytes": 27524,
+      "sha256": "b0947f9fdf4c2e18ae8d242005c03d8038e52c12a97ebecaf50c5f6572d690f5"
+    },
+    {
+      "path": "docs/screens/D.3.13_nhan-vien-nhan-huy.png",
+      "bytes": 26476,
+      "sha256": "35a6645194ed9c4b7dc555f6b473393267b2b6488a349d3ff5c54740e4b04b3c"
+    },
+    {
+      "path": "docs/screens/D.3.14_quay-lai-man-hinh-chi-tiet-kh-doi-voi-nhan-vien.png",
+      "bytes": 19615,
+      "sha256": "d27b9d25c7622f736a0ace5e995920912c28f9eb8016eba82331e3d3707b33cb"
+    },
+    {
+      "path": "docs/screens/D.4.01_hien-hop-thoai-thay-doi-phan-loai.png",
+      "bytes": 37391,
+      "sha256": "693ace3a206a248d6c0768b6aaef9e20e05e106115c0a634c153cc11832ec4e7"
+    },
+    {
+      "path": "docs/screens/D.4.02_chon-phan-loai-khac.png",
+      "bytes": 37260,
+      "sha256": "ccd98bfd6695d04911310e4f632293c20aad14206bfa1f033aaaa56734ac4311"
+    },
+    {
+      "path": "docs/screens/D.4.03_chon-phan-loai-khac.png",
+      "bytes": 37315,
+      "sha256": "ef7cc1ac6d5f6a6b8a1cca000e4e1944b9eb770cddf7cf6ffbc8c48663efc5fd"
+    },
+    {
+      "path": "docs/screens/D.4.04_thay-doi-phan-loai-thanh-cong.png",
+      "bytes": 30693,
+      "sha256": "55e9471766e024141972f8803ad36f7298ba91f0114c20d5b58a4f189c504ee6"
+    },
+    {
+      "path": "docs/screens/D.4.05_thay-doi-phan-loai-that-bai.png",
+      "bytes": 29249,
+      "sha256": "b9812c277e73d231c29068940a6d2fa17566aca4d0844eaf7d7648f2e9ac7fa4"
+    },
+    {
+      "path": "docs/screens/D.4.06_nhan-nut-huy.png",
+      "bytes": 37567,
+      "sha256": "6e31bcd62c17773d0b9be777ff740b07f1cf80f053c2f257c1e162307a5e5cd5"
+    },
+    {
+      "path": "docs/screens/D.4.07_dong-hop-thoai-quay-ve-man-hinh-chi-tiet.png",
+      "bytes": 27524,
+      "sha256": "b0947f9fdf4c2e18ae8d242005c03d8038e52c12a97ebecaf50c5f6572d690f5"
+    },
+    {
+      "path": "docs/screens/E1_xem-so-luong-ton-kho.png",
+      "bytes": 19206,
+      "sha256": "43886a8b1c3857bc5a2924cbb68dcd45f55c0507e7342128419d81dc822d9dca"
+    },
+    {
+      "path": "docs/screens/E2_ket-qua-tim-kiem-nhan-xem-tat-ca.png",
+      "bytes": 62644,
+      "sha256": "4aac850f75ed2bfeda399c31160c13a1829eef40c1ebb22cafeba91e751d9b1d"
+    },
+    {
+      "path": "docs/screens/E3_ket-qua-tim-kiem-nhap-tu-khoa.png",
+      "bytes": 25703,
+      "sha256": "e7006d5a416eda0c1f14e36b3341419c7919f43cde585f2aafca7db8fe89f3be"
+    },
+    {
+      "path": "docs/screens/E4_loi-truy-van-mat-ket-noi.png",
+      "bytes": 18583,
+      "sha256": "01bd9dde6bb5e9a38d8d629ddad4adc43b2583b8b5a858c1c80551dccd2cd432"
+    },
+    {
+      "path": "docs/screens/E5_loi-de-trong-tu-khoa.png",
+      "bytes": 19299,
+      "sha256": "2e005bb4576ac072b69cd8c231f3d650974c6c422d2b823abc34445d173abf21"
+    },
+    {
+      "path": "docs/screens/E6_loi-tu-khoa-khong-hop-le.png",
+      "bytes": 17306,
+      "sha256": "8509ea194895acb5e500fdc3bf1ff1ca4a2c5acd30a814cf16f26b0c0bcaa8c1"
+    },
+    {
+      "path": "docs/screens/E7_khong-tim-thay-san-pham.png",
+      "bytes": 22515,
+      "sha256": "1b0fbc9d478b0830d15c91f4e9851bc7ba89ab3e23bd7fccea43d282ff3250f1"
+    },
+    {
+      "path": "docs/screens/F1.10_tao-don-thanh-cong.png",
+      "bytes": 41391,
+      "sha256": "ac17933f695922c82bdad8af95cd03bd6f7c40e33fe87f0e13c16dfbf52430b0"
+    },
+    {
+      "path": "docs/screens/F1.1_tao-don-hang-ban-dau.png",
+      "bytes": 21663,
+      "sha256": "0a14a99dcc4acb0255f12781a5fcbaa787767abf4ab6545a9d79b6166f84abd0"
+    },
+    {
+      "path": "docs/screens/F1.2_tim-va-chon-khach-hang.png",
+      "bytes": 25622,
+      "sha256": "aa8082b89176346dadb20ea1fdb7da1129ea9d296a1c0e0909a9a80792db05ed"
+    },
+    {
+      "path": "docs/screens/F1.3_da-chon-khach-hang.png",
+      "bytes": 22871,
+      "sha256": "1efcbd03cc0c8508f5506fa282b0778cdd2454b6810a4366e46ef10012c31fb5"
+    },
+    {
+      "path": "docs/screens/F1.4_khong-tim-thay-khach-hang.png",
+      "bytes": 24606,
+      "sha256": "5bb924e36a655bfd75037a231affc040a0c1d278d0961b18fc0479c366be251d"
+    },
+    {
+      "path": "docs/screens/F1.5_tim-kiem-chon-va-nhap-so-luong-san-pham.png",
+      "bytes": 34204,
+      "sha256": "a19be3eed867457d4eb183550839fcb937c56110db0f90deec4731f4e45dd8a4"
+    },
+    {
+      "path": "docs/screens/F1.6_so-luong-khong-hop-le.png",
+      "bytes": 37359,
+      "sha256": "2c166bda155ece9b2b8204f4d0de5a927ba51de3b481802718057476bf827028"
+    },
+    {
+      "path": "docs/screens/F1.7_da-chon-day-du-truong-bat-buoc.png",
+      "bytes": 36575,
+      "sha256": "d6e0b398e7092a9763a3eccd443f35a92bcccc2ba00dd35408adacc0c25a95d0"
+    },
+    {
+      "path": "docs/screens/F1.8_thieu-truong-bat-buoc.png",
+      "bytes": 25160,
+      "sha256": "a524ea7ca42ff52909ef85965fba16fd251560dbb39ab2d5abd76a73532e16b5"
+    },
+    {
+      "path": "docs/screens/F1.9_luu-don-that-bai.png",
+      "bytes": 38999,
+      "sha256": "cd4da10a1f63c4d35b684f053d995fa04f587b9af7fe6797593df6dbf7d5a464"
+    },
+    {
+      "path": "docs/screens/F2.1_don-hang-truoc-khi-sua.png",
+      "bytes": 37275,
+      "sha256": "ff86fc212c03a634781a73186a37899c4766a63b555bf475189fc5f992eff055"
+    },
+    {
+      "path": "docs/screens/F2.2_chon-muc-can-sua.png",
+      "bytes": 43921,
+      "sha256": "0844d4f2cb99fa492913cc8593bc67b9ed359dd3f9997f7f4454b1aa86395341"
+    },
+    {
+      "path": "docs/screens/F2.3_sua-thong-tin.png",
+      "bytes": 44085,
+      "sha256": "d76bf8d75fac05876c4f5956d2ed375ed32454d8eaa3e5c5e00d763379264f36"
+    },
+    {
+      "path": "docs/screens/F2.4_thong-tin-moi-khong-hop-le.png",
+      "bytes": 45835,
+      "sha256": "fcc78c11d8773b5330cce20d5d39540f03202d8471c5bb720994954d98807e89"
+    },
+    {
+      "path": "docs/screens/F2.5_don-da-hoan-tat-khong-the-sua.png",
+      "bytes": 45675,
+      "sha256": "fc235a4e231c61751135dbf73073dfe2ca8db0b225ec758ad508288df8844c77"
+    },
+    {
+      "path": "docs/screens/F2.6_luu-thay-doi-that-bai.png",
+      "bytes": 46082,
+      "sha256": "31716aa120ee98287b9e8bcf57e67701525e8f7571779188a637cc8cfc667d1c"
+    },
+    {
+      "path": "docs/screens/F2.7_sua-don-hang-thanh-cong.png",
+      "bytes": 38931,
+      "sha256": "e1ca96fab309829690d17cde904b84775fd14927b878143682c7a1f063322440"
+    },
+    {
+      "path": "docs/screens/F3.1_don-da-hoan-tat-khong-the-xoa.png",
+      "bytes": 45644,
+      "sha256": "023f48726305188ef9292a392e58d6da2b8a659d2ca94036c0c9c6d115619183"
+    },
+    {
+      "path": "docs/screens/F3.2_thong-bao-xac-nhan-xoa.png",
+      "bytes": 38446,
+      "sha256": "b240e8779dafaad38dbedddc761468ea85ae04c6f64609220887e3d5dd0832e6"
+    },
+    {
+      "path": "docs/screens/F3.3_loi-khong-xoa-duoc.png",
+      "bytes": 42880,
+      "sha256": "0954c875c9faa14bd69d14df85015fd89345034e22353060630dba9fcba9ba6b"
+    },
+    {
+      "path": "docs/screens/F3.4_xoa-thanh-cong-doi-trang-thai.png",
+      "bytes": 42922,
+      "sha256": "f4cca77267e44c7b0a6fd89c1ebdfb1b6f81234ffe751fc24f5694aa5e41d11c"
+    },
+    {
+      "path": "docs/screens/F4.1_danh-sach-don-hang-va-khung-tim-kiem-1.png",
+      "bytes": 51572,
+      "sha256": "ef71b376a34b0b593d6d956d1052a7d77e7e435b5c6be26d92157391cdf363e6"
+    },
+    {
+      "path": "docs/screens/F4.2_danh-sach-don-hang-va-khung-tim-kiem-2.png",
+      "bytes": 50569,
+      "sha256": "88defaa50cd9a0bc887be3ece1b1200a2952ef56a67a2c3857afc8ff630a718a"
+    },
+    {
+      "path": "docs/screens/F4.3_ket-qua-tim-kiem.png",
+      "bytes": 40982,
+      "sha256": "5e941cf4940bbfe1405fdf9b5d37ee1306a4f650bf39685f321c4b2b4cac6e46"
+    },
+    {
+      "path": "docs/screens/F4.4_chi-tiet-don-hang.png",
+      "bytes": 38774,
+      "sha256": "ec7d9b054ec52c46cc5a1aa19537a95a4f087ad2869c2575b85f165e612d0820"
+    },
+    {
+      "path": "docs/screens/F4.5_dieu-kien-tim-kiem-khong-hop-le.png",
+      "bytes": 22470,
+      "sha256": "7375ec65235367d75b423a2025fdf75ddf9d89c019db812e092a5e0ee3ff3918"
+    },
+    {
+      "path": "docs/screens/F4.6_khong-tim-thay-don-hang.png",
+      "bytes": 23502,
+      "sha256": "6ca531b843b21d69931603c443d90da117cbac4455cc27ba4fe6f74ea85fee85"
+    },
+    {
+      "path": "docs/screens/F4.7_khong-tai-duoc-danh-sach.png",
+      "bytes": 23521,
+      "sha256": "ff9498e3da4df5672fbf377b435d68aa0c1ab773486b3dc13c0660bcb52df470"
+    },
+    {
+      "path": "docs/screens/F5.1_thong-bao-xac-nhan-lai.png",
+      "bytes": 32074,
+      "sha256": "60942f85f679f96fee36dfc3e3d069068d349ea2779c6a50b8d22a0aafcdba2e"
+    },
+    {
+      "path": "docs/screens/F5.2_xac-nhan-thanh-cong.png",
+      "bytes": 39497,
+      "sha256": "041b2fee19f2c463bbf358176a97c77907a1562ca7fdba3e9e471ab0a746917f"
+    },
+    {
+      "path": "docs/screens/F5.3_loi-khong-the-xac-nhan.png",
+      "bytes": 41046,
+      "sha256": "63ae48fc0db4ee7826ce3d3990367e3dada0a87dbeefc850132992329e3d19ca"
+    },
+    {
+      "path": "docs/screens/F_quan-ly-don-hang.png",
+      "bytes": 45692,
+      "sha256": "e3a8517d1e4d53fa22407fb76e5b8bb0a65c4da5ca222e9148b6410c16ade551"
+    },
+    {
+      "path": "docs/screens/G1.10_loi-tu-khoa-khong-hop-le.png",
+      "bytes": 35427,
+      "sha256": "eaab5c5510406f5e41d25ed40c9bec36127ed4cca897aaa9d2a16a8f55830d5a"
+    },
+    {
+      "path": "docs/screens/G1.1_tra-cuu-ton-kho.png",
+      "bytes": 39156,
+      "sha256": "b092e6c933eca56e92322465027c746c625fbf447d26ef362e5e062e83eed072"
+    },
+    {
+      "path": "docs/screens/G1.2_tra-cuu-ton-kho.png",
+      "bytes": 39745,
+      "sha256": "302461209085122b66bc9965c85d86be5bea84fec9df3ba5a7f1170d2a105b27"
+    },
+    {
+      "path": "docs/screens/G1.3_chon-1-san-pham-tu-danh-sach.png",
+      "bytes": 27887,
+      "sha256": "ddaba5161af9fe8f6fa4bd39f40a6ff301733f792e48388b0582da56ef614534"
+    },
+    {
+      "path": "docs/screens/G1.4_ket-qua-tim-kiem.png",
+      "bytes": 54274,
+      "sha256": "4d9fe0734f89c15bf7dfe94ee16f76b1785c50c15c92ea190ef3bea07342ac32"
+    },
+    {
+      "path": "docs/screens/G1.5_ket-qua-tim-kiem.png",
+      "bytes": 54087,
+      "sha256": "8fea17fcee3605d3b89a7b7dce679b33c5192e802c49858a6eb2e0d3bee4e24f"
+    },
+    {
+      "path": "docs/screens/G1.6_loi-truy-van-mat-ket-noi.png",
+      "bytes": 20028,
+      "sha256": "b42b3ebdca5ff1812074b22c52c2acbd56b08f3a8d07fabdb0eb81e42929941b"
+    },
+    {
+      "path": "docs/screens/G1.7_khong-tim-thay-san-pham.png",
+      "bytes": 22788,
+      "sha256": "8f437248c8ab0eaa2c4c2d399d865169d8d03cfa9c1cc7a812fb0baca60d3869"
+    },
+    {
+      "path": "docs/screens/G1.8_khong-tai-duoc-danh-sach-san-pham.png",
+      "bytes": 21235,
+      "sha256": "72d1ae0acdf62788a2a1cddb6d228ccdb7e962291ff6258560022a1348ad0abf"
+    },
+    {
+      "path": "docs/screens/G1.9_loi-de-trong.png",
+      "bytes": 37400,
+      "sha256": "974905d407ba170f0b47268e159c4811637a8cb617fff394f0d7b50a407bb6f9"
+    },
+    {
+      "path": "docs/screens/G2.10_loi-so-luong-khong-hop-le.png",
+      "bytes": 22662,
+      "sha256": "783a1e98e7a39cdf12641fc9b7318f09dccb9b398f7f9e9cb9976c97d0a953ce"
+    },
+    {
+      "path": "docs/screens/G2.11_loi-mat-ket-noi.png",
+      "bytes": 24335,
+      "sha256": "b5e25920905d8f9532b2ba20131f3cc9002be398c6b1b7c4b491dee58c9da56e"
+    },
+    {
+      "path": "docs/screens/G2.1_cap-nhat-ton-kho.png",
+      "bytes": 43552,
+      "sha256": "06b1b6a514a27868147fb1acac1b30eac0428eab9e022f816d6e9900a7055333"
+    },
+    {
+      "path": "docs/screens/G2.2_tim-san-pham-cap-nhat.png",
+      "bytes": 16959,
+      "sha256": "11ab54948197555afc2dfc067def18fb5b842a69daa9b55b9d5bba8bd01e62d0"
+    },
+    {
+      "path": "docs/screens/G2.3_form-cap-nhat.png",
+      "bytes": 21966,
+      "sha256": "a824baa37e0eaea9bae27d408e995087f9f1eef177dac03a6ac56d408f93c84d"
+    },
+    {
+      "path": "docs/screens/G2.4_form-da-nhap.png",
+      "bytes": 23460,
+      "sha256": "ef72e3408e2ed817b709fe69fe46668258bd9a43e373579749caf87035000470"
+    },
+    {
+      "path": "docs/screens/G2.5_xac-nhan-ton-truoc-va-sau.png",
+      "bytes": 32764,
+      "sha256": "934d5eb2946586d1c62c35bd098512df1c5964821360785ee200d240fcd6c81c"
+    },
+    {
+      "path": "docs/screens/G2.6_cap-nhat-thanh-cong.png",
+      "bytes": 43568,
+      "sha256": "522af672db4e60fc4fa8a6c641af7f8afad6004bcdba941fbc4a9cbb41180aa3"
+    },
+    {
+      "path": "docs/screens/G2.7_loi-khong-tai-duoc-danh-sach.png",
+      "bytes": 16242,
+      "sha256": "2ad63efb4014aad4ad4ad038a1b290aa09af3cb7740f0992d54fcb149edca0b0"
+    },
+    {
+      "path": "docs/screens/G2.8_tu-khoa-khong-hop-le.png",
+      "bytes": 44812,
+      "sha256": "c593794fb691261d84ec4625d48346e515f0e961ccbb36fc62bc7014cd6f0d1a"
+    },
+    {
+      "path": "docs/screens/G2.9_khong-tim-thay-san-pham.png",
+      "bytes": 17517,
+      "sha256": "72053423d14a4a564437c9e57d7172aa1e54ca7d662b084e7c71584ed6ff1004"
+    },
+    {
+      "path": "docs/screens/G_quan-ly-ton-kho.png",
+      "bytes": 42359,
+      "sha256": "075ec17c1632065d0b56966501c25e600b8c9da6d53df9026527b4ce0cd10914"
+    },
+    {
+      "path": "docs/screens/H1.1_dang-nhap-mac-dinh.png",
+      "bytes": 32415,
+      "sha256": "31c0360f5de55d62e2bc5fe6cdc9b40a52c3984d89f6fe7e58f1ac715c2f04c1"
+    },
+    {
+      "path": "docs/screens/H1.2_dang-nhap-bo-trong-hai-truong.png",
+      "bytes": 35036,
+      "sha256": "e721957f93c8ebd226d57057b1ea63dca21254f10a398d40ae542b1e2e04807c"
+    },
+    {
+      "path": "docs/screens/H1.3_dang-nhap-sai-thong-tin.png",
+      "bytes": 35728,
+      "sha256": "03c7ec85c32629a74650b90448ae6b1762e63d0fb4ba4b94dd534b21cfaab9e0"
+    },
+    {
+      "path": "docs/screens/H1.4_trang-chu-chu-cua-hang.png",
+      "bytes": 46332,
+      "sha256": "8f88e888309d44cc87955350f684183eb197f649f33180ab87d977a52bfa79e8"
+    },
+    {
+      "path": "docs/screens/H1.5_trang-chu-nhan-vien-kho.png",
+      "bytes": 23858,
+      "sha256": "1c8c9ecdf04b3c51f013969b606afdd8e73a4d1eb04763b2dfe8823d5e35c0d3"
+    },
+    {
+      "path": "docs/screens/H1.6_trang-chu-nhan-vien-ban-hang.png",
+      "bytes": 39376,
+      "sha256": "48ebeec5984c9ce458be4e0812049120532b76ff5269ce7ed7a0e4889aff9777"
+    },
+    {
+      "path": "docs/screens/I1.1_xac-nhan-dang-xuat-chu-cua-hang.png",
+      "bytes": 42575,
+      "sha256": "6798aaf4772a11d3d8bc6807c71b7e68680f15bf7f60f362b27cd150a79e737d"
+    },
+    {
+      "path": "docs/screens/I1.2_xac-nhan-dang-xuat-nhan-vien-kho.png",
+      "bytes": 28560,
+      "sha256": "a22eb70d3039c082c52fb649f128666f8a02eacbbe558d11040653cb3525e4d4"
+    },
+    {
+      "path": "docs/screens/I1.3_xac-nhan-dang-xuat-nhan-vien-ban-hang.png",
+      "bytes": 28599,
+      "sha256": "a2d7e0e77d9db097988037e9abc5b47ed532336c1c95d504050e97686191f6b0"
+    },
+    {
+      "path": "docs/screens/I2.1_da-luu-nhap-va-xac-nhan.png",
+      "bytes": 42428,
+      "sha256": "d5e43e611631375a02a2de1c6e72a9a064b60bbb24ab73c6d17311b6ddbab5e5"
+    },
+    {
+      "path": "docs/screens/I2.2_loi-dang-xuat.png",
+      "bytes": 47504,
+      "sha256": "a85d9c3fe8d249a562634012932da509adbd1d388114467f5b87c0f585a6eb73"
+    },
+    {
+      "path": "docs/screens/I2.3_dang-nhap-sau-dang-xuat.png",
+      "bytes": 32415,
+      "sha256": "904839781e23f0b5e6986f49c97cb7855e2eaa98979b9ff079990ca1e0d52e1a"
+    },
+    {
+      "path": "docs/screens/I2.4_sau-khi-huy.png",
+      "bytes": 46328,
+      "sha256": "c8104fd939cc6938eb529ce16c7882040a28cbd1145417b0a37a8c6e3779cb3e"
+    },
+    {
+      "path": "docs/submission/01-PROJECT-OVERVIEW.md",
+      "bytes": 3812,
+      "sha256": "8e0cb336027356c2724d85b693e419f55c0b40adc5c3d7cf5cfac8afab7563ec"
+    },
+    {
+      "path": "docs/submission/02-FRONTEND.md",
+      "bytes": 4060,
+      "sha256": "86bfcb8720593473a1d122ac38b3c4b6d267db22e6dd62f33b74a21c3559cef1"
+    },
+    {
+      "path": "docs/submission/03-BACKEND.md",
+      "bytes": 4401,
+      "sha256": "48c2db467cc176be4707ff2b72a71a4f19025c480821f47ea68f97ea25d49946"
+    },
+    {
+      "path": "docs/submission/04-API.md",
+      "bytes": 3864,
+      "sha256": "ac43cce8b427289f15b32c4e85b18d78bc0dc64765bbf57231b56c4a5d26735f"
+    },
+    {
+      "path": "docs/submission/05-DATABASE.md",
+      "bytes": 15376,
+      "sha256": "dcb2775c7b9df8124ce0d9ad1ad8e4601a86da807cb876329b8894581c1cef6e"
+    },
+    {
+      "path": "docs/submission/06-SYSTEM-ARCHITECTURE.md",
+      "bytes": 3676,
+      "sha256": "301c70c8f7cf926dbe3a3e9c10b26c9e8600528ea1b4b485a5b48375c306c751"
+    },
+    {
+      "path": "docs/submission/07-TESTING.md",
+      "bytes": 8915,
+      "sha256": "58aee39dc41727acbcd08245306d99dcb36a7a9d9f0755835dd71e58aa1c0de0"
+    },
+    {
+      "path": "docs/submission/08-DEPLOYMENT.md",
+      "bytes": 5546,
+      "sha256": "0a82e08e97689442310557485f799ed39ac5761b277abdce315d35118f156e22"
+    },
+    {
+      "path": "docs/submission/09-TEAM-RESPONSIBILITIES.md",
+      "bytes": 2519,
+      "sha256": "14f4817fafd061aa0ea7271d58d7d425fa8501dbd2b8da78b6a2784ea1208420"
+    },
+    {
+      "path": "docs/submission/10-FINAL-ACCEPTANCE.md",
+      "bytes": 6398,
+      "sha256": "d915d5aca42b8af67365f9ab95371f9eddd06c223f186989751b055eeab90a6f"
+    },
+    {
+      "path": "docs/submission/11-DEMO-SCRIPT.md",
+      "bytes": 7418,
+      "sha256": "78bf407aae4b620705f4533544966a8a65ff0b8d7199a9f7b76b62cfe3175578"
+    },
+    {
+      "path": "docs/submission/12-SUBMISSION-MANIFEST.md",
+      "bytes": 5157,
+      "sha256": "555ef9e3219d979976133b40e7ebed569522803ead70ea9598ffad43a09062fe"
+    },
+    {
+      "path": "docs/submission/13-FINAL-SUBMISSION-REPORT.md",
+      "bytes": 8548,
+      "sha256": "0234fb5ed6834d48ef80d68538e2e55bc6cab869b445dd577383f7a1b23e6406"
+    },
+    {
+      "path": "inventory/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "inventory/forms.py",
+      "bytes": 784,
+      "sha256": "1c540007f8b5c3dcb8acbefbb6d88acbd75f04927804e747bfab59f584cb2b0a"
+    },
+    {
+      "path": "inventory/migrations/0001_initial.py",
+      "bytes": 5660,
+      "sha256": "2e2e57177d0fb0d4565e063c56c7e300875594d61fd72e31e32c4680f0f010c2"
+    },
+    {
+      "path": "inventory/migrations/0002_remove_stockhistory_id_stockhistory_code.py",
+      "bytes": 774,
+      "sha256": "25a4bc51ea51fffcc103b2b2bc44d185cc96b3b85a881470788856dd0631c1ec"
+    },
+    {
+      "path": "inventory/migrations/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "inventory/models.py",
+      "bytes": 2625,
+      "sha256": "e03ba9ee774fb17dcd835380bfc78f8bb0107a00e5934874771730ed4a01f137"
+    },
+    {
+      "path": "inventory/selectors.py",
+      "bytes": 1556,
+      "sha256": "f019c05080a2e0c0cba2ca9c0395a3e23e55b451d20fe88a779fc447d4c7d8b5"
+    },
+    {
+      "path": "inventory/services.py",
+      "bytes": 1608,
+      "sha256": "f3118c05364d63efb0d476f7a1c98926174463d5854aa010be74cb892b147576"
+    },
+    {
+      "path": "inventory/tests.py",
+      "bytes": 9605,
+      "sha256": "e9a68e3a525fbd33a0b68a0056ca668f3b154445651fa837902712594fe92ef7"
+    },
+    {
+      "path": "inventory/urls.py",
+      "bytes": 372,
+      "sha256": "7381509c3c74ffef8af3c52806e64ac57ea360c725e1c5ff49a3d3e1ef1e30b1"
+    },
+    {
+      "path": "inventory/views.py",
+      "bytes": 5341,
+      "sha256": "0d5b6a39521239f92068f1a1a74ebed996e5bd11a5c8efc591e9ef42096d5f47"
+    },
+    {
+      "path": "manage.py",
+      "bytes": 362,
+      "sha256": "851d34df52800cba7e3f1b5d7d2627592552948319a936ea37462cad2d410165"
+    },
+    {
+      "path": "orders/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "orders/migrations/0001_initial.py",
+      "bytes": 7631,
+      "sha256": "07128d2c4537c31377d12f53d33c566dc70199587bb59e5ce06799158e3b2f42"
+    },
+    {
+      "path": "orders/migrations/0002_remove_orderitem_id_orderitem_code.py",
+      "bytes": 762,
+      "sha256": "04fdef4e0bbeab5b374132d5ed3bab968130055814de7cf6b6db7a22cc40d231"
+    },
+    {
+      "path": "orders/migrations/0003_order_submission_key_order_version.py",
+      "bytes": 613,
+      "sha256": "f58cc95a2c488b4252109039f34a5045e6fa17f2437cb1fffc975d2dad58efda"
+    },
+    {
+      "path": "orders/migrations/0004_alter_order_submission_key.py",
+      "bytes": 464,
+      "sha256": "550f8b373a28f1259bf60f2115e53cd36048dfe56743aaf515a65fd5551a89d4"
+    },
+    {
+      "path": "orders/migrations/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "orders/models.py",
+      "bytes": 4024,
+      "sha256": "b0988f097fde7ee110df0d824f6ad0427617dea284779c348ea3437bf7f8c211"
+    },
+    {
+      "path": "orders/quoting.py",
+      "bytes": 1755,
+      "sha256": "ebd39eac5810e9a86b385ebac7388749b1f48f055785e2927247f4eec86e15e9"
+    },
+    {
+      "path": "orders/selectors.py",
+      "bytes": 2246,
+      "sha256": "db23e80cb6b929c1841b13d27fea1d0bc4be798e749760282521dbd9c8a1a132"
+    },
+    {
+      "path": "orders/services.py",
+      "bytes": 10224,
+      "sha256": "07682317d05f032b8d68cdc0635bba557c11986d30abf5b610e5e9e47ada5c6a"
+    },
+    {
+      "path": "orders/templatetags/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "orders/templatetags/order_display.py",
+      "bytes": 425,
+      "sha256": "8ba308cf2de6d28eaf5e0029d8120dd407b83fe1678c5c0c705dab87859b8ec0"
+    },
+    {
+      "path": "orders/tests.py",
+      "bytes": 21673,
+      "sha256": "7182d7fab55f3fc914ab90d356884efa1d868291eedfca19e4b98088097d2f64"
+    },
+    {
+      "path": "orders/urls.py",
+      "bytes": 763,
+      "sha256": "37fd042d8a92de3c1dd9ee72dd4a4b3255eac22efd19e52f64cf18e0d8b80bac"
+    },
+    {
+      "path": "orders/views.py",
+      "bytes": 14435,
+      "sha256": "c90f3af6bce880c2c5629ff100f1e67633ade714e4accc089109e235998c1792"
+    },
+    {
+      "path": "reports/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/exporters.py",
+      "bytes": 2164,
+      "sha256": "9e16a5f1bd87cb025273f0a85d56a4e9c6b10c597ab1f057bd7d455a04d958e5"
+    },
+    {
+      "path": "reports/forms.py",
+      "bytes": 2800,
+      "sha256": "17c0a8a7bd86913827c8e90ecebb6d3e16c4a5a4e12d09731cc399f753043fd9"
+    },
+    {
+      "path": "reports/services.py",
+      "bytes": 2736,
+      "sha256": "b7a31c58dfb2766de1ac52882af6c2c4429cb98239e5c7028ae617bec2dc715b"
+    },
+    {
+      "path": "reports/templatetags/__init__.py",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "reports/templatetags/report_display.py",
+      "bytes": 328,
+      "sha256": "bc47a760b51d7b367c02d651a20c00e315ed97e24a7e4d250042d1309a3f15a7"
+    },
+    {
+      "path": "reports/tests.py",
+      "bytes": 9807,
+      "sha256": "0eb77acf635480ad5f710743e9629cda29bacb6d10d692094fab6b75d9b49a27"
+    },
+    {
+      "path": "reports/urls.py",
+      "bytes": 285,
+      "sha256": "c9499806a97fe936863a596f9ce6e2dee4892bb0e9e2738c3b805ff1a9744f13"
+    },
+    {
+      "path": "reports/views.py",
+      "bytes": 3841,
+      "sha256": "38ea2f326c529908601823da4f6acb1716d1ada772392d8fe5d6790193d1f1e3"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 114,
+      "sha256": "0a50b388945972b0082ea0ad4e5bbd2b327d7567cdd8a30d741ceec835b088a7"
+    },
+    {
+      "path": "scripts/backup.ps1",
+      "bytes": 689,
+      "sha256": "d2d59ac36c86872c5618c4b9516287f16b39da31e225915abf6babf5ce3f9d51"
+    },
+    {
+      "path": "scripts/install_backup_task.ps1",
+      "bytes": 1380,
+      "sha256": "756641eefe725ea2c9c1c618b1f296c59714c91966efcacad4a423fb5d0b5dc5"
+    },
+    {
+      "path": "scripts/start_test.ps1",
+      "bytes": 1660,
+      "sha256": "41cb7f0b97f1746053dc13a5768c8e43385cba173e35983db89c787c9638fa73"
+    },
+    {
+      "path": "static/css/accounts.css",
+      "bytes": 5927,
+      "sha256": "4d977c1a7407c0e98420e0aaa403897019522b36d64db732f611b35b1eeb27ac"
+    },
+    {
+      "path": "static/css/auth.css",
+      "bytes": 5112,
+      "sha256": "075e4b8940ea1a4fd4a659ce88e51a4e2dbc9fbc091caa71d244dcf42ed90a4f"
+    },
+    {
+      "path": "static/css/catalog.css",
+      "bytes": 5617,
+      "sha256": "b62e28b42a2fbafe0b86d30399ab1d20332314da305b6a6e00ade2a726bc516e"
+    },
+    {
+      "path": "static/css/components.css",
+      "bytes": 6232,
+      "sha256": "5d983e5abb23a5cecc3c8d18d45fcfa7c4bb593f46fab1faea4bc27b69634c4a"
+    },
+    {
+      "path": "static/css/customers.css",
+      "bytes": 9176,
+      "sha256": "b2d7d545a588f12e95650835df99dc3cc4749367a1b70218cd98a6399a416d28"
+    },
+    {
+      "path": "static/css/inventory.css",
+      "bytes": 11300,
+      "sha256": "92aa9756d7cd73eca03eebef6b266bc1534b5833b6f1c8f37ddfe799d34ee12a"
+    },
+    {
+      "path": "static/css/orders.css",
+      "bytes": 14482,
+      "sha256": "fda6fe10cb511e2e39c991c33d820a346ba8432c0705f4fa7f5a91e4e4e61d3c"
+    },
+    {
+      "path": "static/css/reports.css",
+      "bytes": 8132,
+      "sha256": "2164cfac3c66a93e82b2f40036db74ef10cb9725a33f6eb0c697798477ef1b3c"
+    },
+    {
+      "path": "static/css/theme.css",
+      "bytes": 1077,
+      "sha256": "54c0b8c94a68671263b83a2bf6bca6c1582a9330b3239723cc308fade689526e"
+    },
+    {
+      "path": "static/js/accounts.js",
+      "bytes": 2736,
+      "sha256": "66572b843ce7a1d4dd98e557793e90539de23dd3df36ccd0b85d8eb01430562d"
+    },
+    {
+      "path": "static/js/app.js",
+      "bytes": 2834,
+      "sha256": "8ca3af7cf0cf78f9917ded766372745a260eba54a542686100aefd7b31bdd257"
+    },
+    {
+      "path": "static/js/catalog.js",
+      "bytes": 4678,
+      "sha256": "a649d1d5a31693943ab02bb93d3b05e848a924a3e0c5f9a290a6b475dbae9cbe"
+    },
+    {
+      "path": "static/js/customers.js",
+      "bytes": 3566,
+      "sha256": "9adb94d6179d0dce3f8dde588db3702434521002dff483ada4ddae2664089671"
+    },
+    {
+      "path": "static/js/date-input.js",
+      "bytes": 2536,
+      "sha256": "a3883e47044c8dd4a98fb38d3ab81ff09330dbab19d05d384f468e66086f8647"
+    },
+    {
+      "path": "static/js/form-drafts.js",
+      "bytes": 3896,
+      "sha256": "253a9c754877f80af18b2c0578b3de253665c8a62b66e001ba7fb8970316225f"
+    },
+    {
+      "path": "static/js/http.js",
+      "bytes": 664,
+      "sha256": "e457f2fb6283c7f54c0ff3f191753f935047c694e6327cedce4dc99658f97648"
+    },
+    {
+      "path": "static/js/inventory.js",
+      "bytes": 3798,
+      "sha256": "e2b1d603ddad3b2f0d76913a98153d13d33b27be91705f4b020caa5cccab33a4"
+    },
+    {
+      "path": "static/js/money-input.js",
+      "bytes": 3928,
+      "sha256": "44852787acf35e1b1df1e64f664b80dabfafee0a5ade32f4ec80be6a970749a6"
+    },
+    {
+      "path": "static/js/order-drafts.js",
+      "bytes": 2571,
+      "sha256": "3cefd0361ab9ed31faf18dad15bfc1e17f7deb57b1b10f0fff3d3ebc9c0deb54"
+    },
+    {
+      "path": "static/js/orders.js",
+      "bytes": 21213,
+      "sha256": "bb360d6cddf0cea556b9f285ff6cde10cba894655749c0a16d423264ff5beb5c"
+    },
+    {
+      "path": "static/js/reports.js",
+      "bytes": 3648,
+      "sha256": "c0a3c2513aa3baba9e77e907b3c9b82cae55eeabab3edcf154b1d2b05cc96ac2"
+    },
+    {
+      "path": "templates/403.html",
+      "bytes": 423,
+      "sha256": "deab2b3d81c108f26c06571b266010c111bc373e8e71643e8072039abe53e3b7"
+    },
+    {
+      "path": "templates/accounts/delete_dialog.html",
+      "bytes": 942,
+      "sha256": "df5b0219c62e2257bf203279172388089d0a450a9a880150b575b2202dc9888e"
+    },
+    {
+      "path": "templates/accounts/employee_field.html",
+      "bytes": 729,
+      "sha256": "97cb298ed684271704149a3c51f8480378e5a620cc8abed55c54756dd9a621e0"
+    },
+    {
+      "path": "templates/accounts/employee_form.html",
+      "bytes": 1966,
+      "sha256": "b12dd4b40be437d63914bcd412fa5daac111cd6c83a9f44a5e0235538fd67aed"
+    },
+    {
+      "path": "templates/accounts/employees.html",
+      "bytes": 1955,
+      "sha256": "4aa9c4a219b0260a166fea66dee7f0b9302060a0d833bc7ec09bd4f3c4c7e3c9"
+    },
+    {
+      "path": "templates/accounts/feedback.html",
+      "bytes": 311,
+      "sha256": "4322a69b61ea03d86401ca7c938b01c1c0722ef48b427818a8e94095ddf1e437"
+    },
+    {
+      "path": "templates/accounts/login.html",
+      "bytes": 2449,
+      "sha256": "e2dcb02e2b9ee22be1c7c96cb484d8cbd72ffa59addf22c7d8f6d90fec072fb6"
+    },
+    {
+      "path": "templates/accounts/management_base.html",
+      "bytes": 294,
+      "sha256": "5f7b62792252169fbee3fb8ec40ced8ec63f7d99f74dee56dcfcac178390b691"
+    },
+    {
+      "path": "templates/base.html",
+      "bytes": 1161,
+      "sha256": "b3b83ac2710728d4c38a78707ec9a6728cef00fe136c4cf8a6ec0008ff1f3b3d"
+    },
+    {
+      "path": "templates/catalog/base.html",
+      "bytes": 296,
+      "sha256": "ccaec1e4e73ca89477276434a14f1173c143b04f74e7ea78a6830ebbdc6edd44"
+    },
+    {
+      "path": "templates/catalog/blocked_dialog.html",
+      "bytes": 435,
+      "sha256": "5abd345ffc92ade3b829a20c0172ccffbcafc776ba75311921783947d2c6014b"
+    },
+    {
+      "path": "templates/catalog/delete_dialog.html",
+      "bytes": 534,
+      "sha256": "37b0ad209a8905f0602775b2e14b91fca7100be60372895a54518afb7962a58d"
+    },
+    {
+      "path": "templates/catalog/detail.html",
+      "bytes": 520,
+      "sha256": "4dd617c0ca5e46f2661f89950fc8855684d3322b84d866a74cde1c092ef36cf7"
+    },
+    {
+      "path": "templates/catalog/feedback.html",
+      "bytes": 289,
+      "sha256": "6b496b5192922bada824699a8ed1854db0463baf09f07b553493260c40236202"
+    },
+    {
+      "path": "templates/catalog/field.html",
+      "bytes": 440,
+      "sha256": "84162822df64cd2fa2dd2a2942a1a0873a525e6c6cba83c27e85f348ad524bd3"
+    },
+    {
+      "path": "templates/catalog/form.html",
+      "bytes": 2070,
+      "sha256": "b3ac16e271639f519960fc08a6c5fd8fde3e6ac724917e8bfbcf9eb088ae3807"
+    },
+    {
+      "path": "templates/catalog/list.html",
+      "bytes": 2172,
+      "sha256": "99e587f146ad7885899fcfcfc44760790ad92bfefa6df9bfec24b7f36a168b74"
+    },
+    {
+      "path": "templates/catalog/unavailable.html",
+      "bytes": 342,
+      "sha256": "f967ea697c1e613dcf404f977093922a3bf3d7c5d24ccc230400d2b03f851b07"
+    },
+    {
+      "path": "templates/core/developing.html",
+      "bytes": 362,
+      "sha256": "b3d826296c3083689d124fe3b0f944d089ec30d9af52eff2222f4eea6ff1ecfa"
+    },
+    {
+      "path": "templates/core/home.html",
+      "bytes": 1540,
+      "sha256": "d5ad100c3c822f8c4bc195d474b782eb7a422531d574d87915b58b0dd368cbec"
+    },
+    {
+      "path": "templates/customers/base.html",
+      "bytes": 300,
+      "sha256": "f26bd46651fa67142dc447e8db69ea80dceb73280cf9b07f04a8e2932a04162a"
+    },
+    {
+      "path": "templates/customers/detail.html",
+      "bytes": 1264,
+      "sha256": "e3e9c2de72689bf7f6ed39f991bc1a9d6911a2f36757a3e8de16d253b9c0ff23"
+    },
+    {
+      "path": "templates/customers/feedback.html",
+      "bytes": 313,
+      "sha256": "78932bcc72c714a1ad8baf4e94af18368d0d7f4cfd05d707c71713c2a90144ab"
+    },
+    {
+      "path": "templates/customers/field.html",
+      "bytes": 268,
+      "sha256": "a0ab415876a65f33057c379583189188b24e4a51c40bbc3ab772021b8a9380c2"
+    },
+    {
+      "path": "templates/customers/form.html",
+      "bytes": 2050,
+      "sha256": "c0eabcbdac7f4e30046e51f80c47b1f53912ee7960a157aa8f4f251b8c31a8de"
+    },
+    {
+      "path": "templates/customers/group_dialog.html",
+      "bytes": 1339,
+      "sha256": "9b6e2e0a8490031b01ac5aeed49f1a68c000687899595dde97167e6152b119e4"
+    },
+    {
+      "path": "templates/customers/group_select.html",
+      "bytes": 1078,
+      "sha256": "6ef7b87c70600c2f011dee393da51305a24cc7e4dae0c673f0ef2b9df554e3eb"
+    },
+    {
+      "path": "templates/customers/list.html",
+      "bytes": 1852,
+      "sha256": "683804bf20c133d471d28d72891b9df10ab64a243be60e5fb6f2d5c709f61866"
+    },
+    {
+      "path": "templates/customers/unavailable.html",
+      "bytes": 349,
+      "sha256": "56caadebd0d62e7dfeaf5c33199a03e3e15fe4a130d5eb5114d2f3f9286d7c20"
+    },
+    {
+      "path": "templates/inventory/base.html",
+      "bytes": 266,
+      "sha256": "b451e4a6f04de7da79498b28f86662c289fa416f3fdc45e973047c6400f5f5ee"
+    },
+    {
+      "path": "templates/inventory/feedback.html",
+      "bytes": 315,
+      "sha256": "41adbd904cac697f2373860a88e9df114c96bcb2dbed2d4f24213cd601b9aa3a"
+    },
+    {
+      "path": "templates/inventory/list.html",
+      "bytes": 4494,
+      "sha256": "c763ceb86b3475268bd5e621c1e55d67cc93d1b432803d1341d475e3bab22dfa"
+    },
+    {
+      "path": "templates/inventory/overview.html",
+      "bytes": 1636,
+      "sha256": "d173bd52c3c83149815e0f003cf81266f838cda0223a83fc47ec8a65200c19a0"
+    },
+    {
+      "path": "templates/inventory/row.html",
+      "bytes": 584,
+      "sha256": "3ffb7622b0b17ae2f7e2ad7dd35539294f22f7833c473ca2d27c5da61831df9f"
+    },
+    {
+      "path": "templates/inventory/search_icon.html",
+      "bytes": 168,
+      "sha256": "93f900d2eae1a96c37b1c5b481d73b3ee270bbfaf3bf078e94d0a9dd247d958d"
+    },
+    {
+      "path": "templates/inventory/update.html",
+      "bytes": 2930,
+      "sha256": "e84a60dcb2cdb915e3f1b2a8b1d4b0ecb1d3577b5733496d6828ab8ee99f3654"
+    },
+    {
+      "path": "templates/orders/base.html",
+      "bytes": 258,
+      "sha256": "79149d132754bc6938aa0324296a7267f4508becabc4a66121e50e1154963b82"
+    },
+    {
+      "path": "templates/orders/detail.html",
+      "bytes": 1312,
+      "sha256": "1808803a4725cdee65c5f2b2bc30e217db4e4ec3decc618a5dbdc876545fd79c"
+    },
+    {
+      "path": "templates/orders/dialog.html",
+      "bytes": 755,
+      "sha256": "4f95ddce03a685cd7286be84b3bafe261016dce977f4cafbddc7e936fe45ad99"
+    },
+    {
+      "path": "templates/orders/feedback.html",
+      "bytes": 274,
+      "sha256": "d0a55a896555b51d03b8941eca80f965f03df411656415fef06e12d93c7b0b6e"
+    },
+    {
+      "path": "templates/orders/form.html",
+      "bytes": 3950,
+      "sha256": "3033af8e1dea25d884b5fe8fcd288d7cbf7fb60646140fa1f78a95c0ba3538eb"
+    },
+    {
+      "path": "templates/orders/home.html",
+      "bytes": 1035,
+      "sha256": "f88440bcee42b3a72c2f09aae47639f8c642888d58617504b7e087f99319ac00"
+    },
+    {
+      "path": "templates/orders/info.html",
+      "bytes": 426,
+      "sha256": "5a3c7f198aa22b06026e22230188c9bcad1e875b28610fbe6c3ff3768909648e"
+    },
+    {
+      "path": "templates/orders/item.html",
+      "bytes": 416,
+      "sha256": "84e38f14445ab7da0a4dccfeb26e8ab2e38d68ddedacc8cdf237053d7e94d3af"
+    },
+    {
+      "path": "templates/orders/list.html",
+      "bytes": 3357,
+      "sha256": "13dc669462fcbac37be35f55546f4fd99238dcae5f1a32d2b73e61fa0f1dfbbb"
+    },
+    {
+      "path": "templates/orders/picker.html",
+      "bytes": 2137,
+      "sha256": "5a10649cbecfb02847bd451cc69c58a9e036415469d75335d01901939466afb8"
+    },
+    {
+      "path": "templates/orders/row.html",
+      "bytes": 1457,
+      "sha256": "c531de7fb8db3a6f880f7e54a2a6f7117eb9ec5295d4a54159a1fbb1c7eedd30"
+    },
+    {
+      "path": "templates/orders/status.html",
+      "bytes": 144,
+      "sha256": "c39bec530adc29d8365b98da8751a849843714e170e1225e7932e396e3046eab"
+    },
+    {
+      "path": "templates/partials/appbar.html",
+      "bytes": 682,
+      "sha256": "d554be6c34bfa417a849fae87e1afdf51954138888ed350a44e53b060e304517"
+    },
+    {
+      "path": "templates/partials/badge.html",
+      "bytes": 86,
+      "sha256": "a4336d7e12f6882d1e083d24188f3d18eb96b35af4318978c07b18c0e50813f5"
+    },
+    {
+      "path": "templates/partials/bottom_actions.html",
+      "bytes": 244,
+      "sha256": "60b3442a1abdb945e1737f2eff577c004219abb9a147ac38bff1a741559c2754"
+    },
+    {
+      "path": "templates/partials/button.html",
+      "bytes": 164,
+      "sha256": "7aa5fbf5762a0e4b6c356f1b2ad99a11d96a41ff0663912ac489a1490a45b598"
+    },
+    {
+      "path": "templates/partials/card.html",
+      "bytes": 133,
+      "sha256": "0c78dd5c7d75a6c9deebfc3ac63c209828d9ef1b44dea0ac929879850fd4c37b"
+    },
+    {
+      "path": "templates/partials/confirm_dialog.html",
+      "bytes": 513,
+      "sha256": "a0581f127a90e1e0bd5ec7b20d69c8f3ab3095984de6643ea070592de7afe944"
+    },
+    {
+      "path": "templates/partials/icon.html",
+      "bytes": 2458,
+      "sha256": "42c142f959d08910d1a30a0e106ace2becec46749253b9d9fd837b0f39f9bf95"
+    },
+    {
+      "path": "templates/partials/input.html",
+      "bytes": 217,
+      "sha256": "65b5db38675022521d1d882e984c82999634a2914339241eaa34688aa0fc23cc"
+    },
+    {
+      "path": "templates/partials/logout_dialog.html",
+      "bytes": 773,
+      "sha256": "18db969f3017ad45b263640bef3b18b5e06e15e761c82c225ca3fdb66cfcd57d"
+    },
+    {
+      "path": "templates/partials/notice.html",
+      "bytes": 217,
+      "sha256": "755be24b935c3112180e924c564e6b3d64b97f69d61fdd051f9acac4d9c5274c"
+    },
+    {
+      "path": "templates/partials/pagination.html",
+      "bytes": 1055,
+      "sha256": "78ad2eb5f834a849e9459136083183306cafee8554cfb42fcdf10ed7f1c0e826"
+    },
+    {
+      "path": "templates/reports/feedback.html",
+      "bytes": 324,
+      "sha256": "3108c346336ed1c28c7e723346e3857fdf1ea43f3de9410c1768bf2d4d6b01c3"
+    },
+    {
+      "path": "templates/reports/filter.html",
+      "bytes": 2716,
+      "sha256": "0bb08d64834f49a6d2f6ed1ed625a65f60db47a0fff10b57ba3bceafb67b2846"
+    },
+    {
+      "path": "templates/reports/page.html",
+      "bytes": 976,
+      "sha256": "826cbcd86aab37dd32a03605116ddfe9ac05cc18af8f14376a90b2ba9f08e339"
+    },
+    {
+      "path": "templates/reports/result.html",
+      "bytes": 1807,
+      "sha256": "f01f6aa715571f41976208c2798b617129484b80b304a41b24379766c652a1a3"
+    },
+    {
+      "path": "templates/reports/select.html",
+      "bytes": 795,
+      "sha256": "5226cb6e9108af0f123e535b200ccd010378e49e4d37fcc3141d1cd3e96457e8"
+    },
+    {
+      "path": "tools/accounts_ui_review.mjs",
+      "bytes": 7722,
+      "sha256": "672f1b274eb17810c2a2154328d8932728c2203a3d1e22319c8357ee9e15de7a"
+    },
+    {
+      "path": "tools/build_submission_inventory.py",
+      "bytes": 3995,
+      "sha256": "9d100df01bc5084a52d0b51448d191674dc508c4fd65556ed2aa1df751e091bb"
+    },
+    {
+      "path": "tools/build_ui_audit.py",
+      "bytes": 5729,
+      "sha256": "67a9cea075a3f0000651d7c117920e4dead0a7aec1bcd1e3f6211002a4a87cac"
+    },
+    {
+      "path": "tools/catalog_regressions.mjs",
+      "bytes": 5969,
+      "sha256": "98673b6d41cbc44d480ed7560b53289efde776d068988eb16b5e1bb86110950c"
+    },
+    {
+      "path": "tools/catalog_ui_review.mjs",
+      "bytes": 5798,
+      "sha256": "dddf6bf553d137db201f2b2fda1dcbf615f5ca576488d2ac5e55e94d4c0fba79"
+    },
+    {
+      "path": "tools/check_deployment.py",
+      "bytes": 3393,
+      "sha256": "c8ff7b6e548e9d7f4c0ac14591e5379bb1105183ce9657e05c6190aa9b4ecc4f"
+    },
+    {
+      "path": "tools/check_refactor.py",
+      "bytes": 2554,
+      "sha256": "1d8a6b7ef5d6047079fe408d2504d887c348c4292ded7a1decfac4681ded19d9"
+    },
+    {
+      "path": "tools/compare_ui_revisions.mjs",
+      "bytes": 3019,
+      "sha256": "770d5e521e00c426412d9d10af80d93bc5ac3e2e489483a90d9281c5fb06327b"
+    },
+    {
+      "path": "tools/customers_ui_review.mjs",
+      "bytes": 8393,
+      "sha256": "340555f226518c73502c1bcc809c04e97f0a61f7a9deac41a5a39b754c1366d5"
+    },
+    {
+      "path": "tools/draft_reliability_review.mjs",
+      "bytes": 8521,
+      "sha256": "2d0f5dfc119915b10ff230fc6555e0cffe0075603e6a964bbac4852d22fc796f"
+    },
+    {
+      "path": "tools/end_to_end_review.mjs",
+      "bytes": 11603,
+      "sha256": "eb637aa40be005746fde80d5cf648e32d410944e5349d0bdea8cac5cf2805714"
+    },
+    {
+      "path": "tools/feedback_review.mjs",
+      "bytes": 5988,
+      "sha256": "af320f3e57362e01f8469be2bea14b7d75ec25483621eba6e3a064925487709e"
+    },
+    {
+      "path": "tools/final_controls_review.mjs",
+      "bytes": 6970,
+      "sha256": "9908909bff06babd4972cd8bd030dccf6143792ff00e6261522b477cb0e5ef4c"
+    },
+    {
+      "path": "tools/full_ui_review.mjs",
+      "bytes": 8787,
+      "sha256": "ec0f83f5c51936acf9e5fce49ac0a36e0d7b503b844e09b076a10b4470f0bf4d"
+    },
+    {
+      "path": "tools/home_layout_review.mjs",
+      "bytes": 3539,
+      "sha256": "30d964065bf9c51ba1583e9abc4a92494b917aed951356016ac708317eea939a"
+    },
+    {
+      "path": "tools/inventory_ui_review.mjs",
+      "bytes": 6245,
+      "sha256": "c3210aa52d554c29872e3d2d3adaf3b9cc0033490c4e18dabeca5cc7f7037f34"
+    },
+    {
+      "path": "tools/order_input_review.mjs",
+      "bytes": 6120,
+      "sha256": "c8703f04d841e2bfdcb8d9bc81e3eebb6731af218da682b9d74b81550ec07c18"
+    },
+    {
+      "path": "tools/orders_flow_review.mjs",
+      "bytes": 6536,
+      "sha256": "edb85965a395665c0cd30ab1e7bac8fcc949abdf4c71b42a43b03bacd3d2cf9f"
+    },
+    {
+      "path": "tools/orders_ui_review.mjs",
+      "bytes": 7075,
+      "sha256": "53d41ec2d03b64666d83432c5a582c892c941c883ddb4934a794e658c6934252"
+    },
+    {
+      "path": "tools/package_submission.py",
+      "bytes": 8655,
+      "sha256": "c153b91beb01579797a6d2f3886feb829c7db1106c6e0ee067f80a95c5def737"
+    },
+    {
+      "path": "tools/refactor_10c_qa_setup.py",
+      "bytes": 1043,
+      "sha256": "93929536e5fe88a47d099145c9cdeddf0075790eb0bcc51a88873a91e45eb553"
+    },
+    {
+      "path": "tools/render_accounts_review.py",
+      "bytes": 2968,
+      "sha256": "7f59ee81ea50a8dbdac9bb8860e3273be5bb47fa59b31bb48a0e33ebf0ef7914"
+    },
+    {
+      "path": "tools/render_catalog_review.py",
+      "bytes": 6674,
+      "sha256": "bb8c2fdf516507002e6ef077b32282ecee46a81da31053afbe78ab295a717a15"
+    },
+    {
+      "path": "tools/render_customers_review.py",
+      "bytes": 7320,
+      "sha256": "29bc1cda8fb819b673916d9bda4e379f070c330ed14e2113e892527515435919"
+    },
+    {
+      "path": "tools/render_error_fixture.py",
+      "bytes": 794,
+      "sha256": "d612683156bbf64dea4e0a7616f0d58bd4dd3bcb71f680ecd73d41f6bcd99ba4"
+    },
+    {
+      "path": "tools/render_foundation_review.py",
+      "bytes": 2298,
+      "sha256": "d05c375877663c42b77152b0a9b6d7d4b86702dbe6e77006685a56cba75dfa35"
+    },
+    {
+      "path": "tools/render_inventory_review.py",
+      "bytes": 4069,
+      "sha256": "17e4ec1b1d6e319eee96c03c86c5ec7e3b8adf4fff0ac4ee43c31a3725044dcd"
+    },
+    {
+      "path": "tools/render_orders_review.py",
+      "bytes": 6147,
+      "sha256": "d8f925aac93ca6007d5899b7a868173ad171890c29c69997e2f4549736962dab"
+    },
+    {
+      "path": "tools/render_reports_review.py",
+      "bytes": 3922,
+      "sha256": "e7d0f80ea1cedcdea9f1b3b52dd6640d3123e2728120344b0d9bf43cf9cbc15a"
+    },
+    {
+      "path": "tools/reports_ui_review.mjs",
+      "bytes": 7128,
+      "sha256": "32e0066676fa073726e1cd3b88f2b34aec42163b366f7a2a56461559e02485e1"
+    },
+    {
+      "path": "tools/test_frontend_modules.mjs",
+      "bytes": 3051,
+      "sha256": "ee594c68e154083015c3bcaeae009f8e0aefc4ce3c8dda7bf005d9f862036271"
+    },
+    {
+      "path": "tools/ui_review.mjs",
+      "bytes": 5813,
+      "sha256": "3ef26410a7bdb9008476ddbbb4e9e729578d2613ab05d14231a7ee53436ec0a7"
+    },
+    {
+      "path": "tools/unit_edit_review.mjs",
+      "bytes": 4597,
+      "sha256": "45d08a8a9a08aae3de8ca7812ab7e2752d16dff878912d65c7f873eb89126a62"
+    }
+  ],
+  "note": "Hashes cover source files; this generated manifest does not hash itself."
+}

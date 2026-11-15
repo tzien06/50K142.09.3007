@@ -1,0 +1,20 @@
+:root {
+  --bg: #FFF7E3; --surface: #FFFFFF; --brand: #8C4227;
+  --accent: #EFAC3D; --soft: #FCE9A4; --border: #EDCD98;
+  --muted: #796455; --danger: #AE2C2A; --danger-soft: #FBE0DC;
+  --disabled-bg: #E5E0D9; --disabled-text: #999488; --overlay: rgba(0,0,0,.5);
+  --logout-overlay: rgba(0,0,0,.4);
+  --chip-bg: color-mix(in srgb, var(--accent) 16%, transparent);
+  --chip-border: color-mix(in srgb, var(--accent) 60%, transparent);
+  --font: 'Inter', system-ui, sans-serif; --font-brand: 'Be Vietnam Pro', system-ui, sans-serif;
+  --text-login: 36px; --text-greeting: 32px; --text-appbar: 20px;
+  --text-heading: 17px; --text-body: 15px; --text-small: 12px;
+  --text-brand: 26px; --text-kicker: 14px; --text-chip: 13px; --text-alert: 14px;
+  --radius-input: 10px; --radius-login: 11px; --radius-card: 12px;
+  --radius-logout: 13px; --radius-feature: 15px; --radius-dialog: 20px;
+  --radius-badge: 10px; --radius-page: 8px; --radius-pill: 999px;
+  --radius-check: 4px; --radius-icon: 3px;
+  --report-shadow: rgba(121,100,85,.2);
+  --text-table: 11px;
+  --dialog-ink: #3D2416;
+}

@@ -1,0 +1,17 @@
+.venv*
+__pycache__/
+*.py[cod]
+db.sqlite3
+db.sqlite3-*
+.env
+staticfiles/
+.browser-profile/
+artifacts/
+dist/
+*.log
+backups/
+.env.*
+!.env.example
+data/
+*.sqlite3
+*.sqlite3-*
